@@ -73,4 +73,4 @@ Roughly zero on a quiet month — phase 1 is shell and the gate stops there. On 
 
 ## After a merge
 
-If the PR changed `keri-doctrine.md`, the review panel is still reading the old copy. Run `./sync-reference.sh` in `~/code/wot/keri-review-panel`. The PR body says so when it applies.
+The review panel vendors the chapters, the assembled `keri-bible.md` and the doctrine, so any refresh that changes a chapter leaves it reading the old copy, whether or not the doctrine moved. Run `./sync-reference.sh` in `~/code/wot/keri-review-panel` after every merge that touches `bible/` or `keri-doctrine.md`, and commit there. The PR body says so when it applies.

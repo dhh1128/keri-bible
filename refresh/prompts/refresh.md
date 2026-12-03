@@ -72,6 +72,6 @@ Anything you cannot settle goes under `JUDGMENT NEEDED` in the report rather tha
 4. **Re-anchored only** — citations whose line numbers moved and whose claims did not.
 5. **Reviewed and dismissed** — counts by class, and the one-line reason for anything a reader might expect to have mattered.
 6. **Cuts** — quotes removed for failing verification, and what each used to support.
-7. **JUDGMENT NEEDED** — proposed new chapters, proposed manifest changes (untracked branches, `chapters` mapping), doctrine changes owing a panel sync, unresolved tensions, anything upstream that Daniel may want to raise himself.
+7. **JUDGMENT NEEDED** — proposed new chapters, proposed manifest changes (untracked branches, `chapters` mapping), a reminder that the review panel owes a sync whenever a chapter or the doctrine changed (it vendors both, so a chapter-only month still owes one), unresolved tensions, anything upstream that Daniel may want to raise himself.
 
 **Update `refresh/sources.yaml` pins as you go, not at the end.** The moment a note is re-read against a commit, advance that source's `last_mined` — bookkeeping done incrementally survives being cut off, and a single pass at the end is the first thing lost when a run is truncated. `last_scanned` advances for every source scanned, which you can do right after triage. `last_mined` advances **only** for notes actually re-read; if you are unsure whether a note was genuinely re-read against a commit, it was not.
