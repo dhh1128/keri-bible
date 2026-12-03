@@ -1,0 +1,10 @@
+// Cloudflare Worker for the KERI Bible MCP server. Deployed by Workers Builds from this directory
+// (root directory: mcp, build command: npm ci && npm run corpus, deploy command: npx wrangler deploy).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "keri-bible-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true }
+}

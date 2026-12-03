@@ -1,0 +1,26 @@
+{
+  "name": "keri-bible-mcp",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "corpus": "python3 build_corpus.py",
+    "build": "npm run corpus && tsc --noEmit",
+    "dev": "npm run corpus && wrangler dev",
+    "deploy": "npm run corpus && wrangler deploy",
+    "test": "npm run corpus && vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261201.1",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "wrangler": "4.170.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261129.1": true
+  }
+}

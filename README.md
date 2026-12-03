@@ -24,6 +24,7 @@ The corpus is also packaged as an Agent Skill, `keri-bible`, that does two jobs.
 - Claude Code: `claude plugin marketplace add dhh1128/keri-bible`, then `claude plugin install keri-bible@keri-bible`.
 - claude.ai, the Claude desktop app and ChatGPT: download https://dhh1128.github.io/keri-bible/keri-bible-skill.zip and upload it in the product's skills settings, which some plans and organizations have to turn on first.
 - Codex, or Claude Code without the plugin: unzip the same file into your skills directory (`~/.codex/skills/` or `~/.claude/skills/`).
+- Clients that speak MCP but cannot load a skill, such as Cursor or Zed: connect to the remote MCP server in [`mcp/`](mcp/README.md), which serves the same corpus under the same stamp, with tools to search, read sections, and fetch the doctrine and the marker legend.
 
 ### Asking a question
 
