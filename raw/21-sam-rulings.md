@@ -48,9 +48,11 @@ Ruling: "Key event messages, because they are signed and must be verifiable inde
 
 The same comment separates the two version numbers that travel with a message: "there should be no reason that attachments can't be version 2 even when the message is V1, except when talking to a V1-only parser." And it states the migration consequence plainly: "there is no backward-compatible path for new v2 key event messages."
 
+Re-read with `gh api` on 2026-12-03, the comment also states the migration intent and its order. Intent: "And we want to deprecate v1 only parsers as fast as possible." and "Which is why we want to migrate to v2 parsers ASAP." Capability: "The v2 parser can handle both v1 and v2 messages and attachments." Order: "So accepting v2 key events is the first step.", then query and reply messages, and "Exchange messages last since they have the biggest changes". Status: "production v1 implementations have not yet adopted the v2 parser (which has been out for over a year)" and "So the main branch is in transition." These are statements of intent in the architect's own voice, so `bible/04` marks them [architect], while the wire rule above stays [proposal].
+
 Question settled: whether replay should derive the attachment genus from each event's own `pvrsn` (dhh1128's review had called that "the right direction"). Sam's answer is no as a default: the attachment version follows the receiving parser, not the message.
 
-Cross-check: consistent with `bible/04` on genus/version as a stream-level property, but the bible does not state the rule that a v1 key event may travel with v2 attachments, nor that v1-only parsers are a dead end. Missing; belongs in `bible/04` near the genus/version discussion. Not checked in code.
+Cross-check: consistent with `bible/04` on genus/version as a stream-level property. The attachment rule, the dead end for v1-only parsers and the migration intent are in `bible/04` section 9.1 (`#version-targeting`) since 2026-12-03, and doctrine rule 25 states the consequence for new work. Not checked in code.
 
 ### R-003 Key-state currency for a signature group is the last establishment event, read from the Kever
 
