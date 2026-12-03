@@ -830,10 +830,6 @@ Ranked by how likely the absence is to make a reader build the wrong thing, then
 15. R-055, R-054, R-063, R-057, the IPEX design posture: predefined DAG shapes, receiver AID always present and participation not correlation, constructors not schemas against premature leaks, v2-only anchoring. Chapter `bible/08`, with `bible/06` for the EGF angle.
 16. R-080, Edge Section validation as its own layer outside IPEX verification; built at `740cef879` as `acdc/evaluating.py`, with `I2I` and the operator default inside the layer and no caller switch. Chapters `bible/08` section 5a and `bible/05` section 5.
 17. R-019, R-017, R-018, R-020, CESR code-table doctrine: codes encode encoding not usage, fixed codes cost at most two bytes, goldilocks agility, the Ed448 seed defect. The post-quantum codes they concern were reverted from `v1.1` and are `[proposal]` in PRs #185 and #186. Chapter `bible/04`.
-17a. R-082, the Registrar operates under the issuer's auspices without being a phone-home; isolation is at the Observer; the two-throats regulatory argument. Chapters `bible/05` §registrar-observer and `bible/06`.
-17b. R-083 / T-14, `t` optional only in a non-native `acm`; the spec sentence saying otherwise is an error. Chapter `bible/05`.
-17c. R-081, SEDI requires independent-registry bulk issuance, and shared-registry is optional. Chapter `bible/05` §bulk issuance, with item 9.
-17d. R-032's code status: `I1I` and `DI1I` are implemented in keripy at `740cef879`, which `bible/07:263` denies. Chapter `bible/07`, `bible/08:146`.
 18. R-013, R-014, R-016, delegation traits in practice: custodial versus horizontal scaling, `DND` enforcement in the Kever, `DID` consequence left to the relying party and to EGFs. Chapter `bible/03` §8.
 19. R-034, same issuer means a nested block, different issuers mean separate ACDCs. Chapter `bible/05` §4.
 20. R-065, R-066, decorrelation as the achievable goal; bulk issuance and blinded edges against standing-edge correlation. Chapter `bible/06` §4 and `bible/05` §5.
@@ -844,6 +840,10 @@ Ranked by how likely the absence is to make a reader build the wrong thing, then
 25. R-021, the parser swallows exceptions to avoid becoming an oracle, with `parseOneBare` as the raising wrapper. Chapter `bible/02` or `bible/04`.
 26. R-053, R-062, R-064, R-056, R-058, smaller IPEX facts: offer `o`, the four-tier taxonomy, the `m` field's open status, IPEX's likely separate spec, the exposure-not-meaning rationale. Chapter `bible/08`.
 27. R-001, R-007, R-009, R-010, R-078, small facts and history. Chapters `bible/03`, `bible/04`, `bible/08` §5a.
+28. R-082, the Registrar operates under the issuer's auspices without being a phone-home; isolation is at the Observer; the two-throats regulatory argument. Chapters `bible/05` §registrar-observer and `bible/06`.
+29. R-083 / T-14, `t` optional only in a non-native `acm`; the spec sentence saying otherwise is an error. Chapter `bible/05`.
+30. R-081, SEDI requires independent-registry bulk issuance, and shared-registry is optional. Chapter `bible/05` §bulk issuance, with item 9.
+31. R-032's code status: `I1I` and `DI1I` are implemented in keripy at `740cef879`, which `bible/07:263` denies. Chapter `bible/07`, `bible/08:146`.
 
 Process rulings (R-073 to R-077) belong in `refresh/README.md` or `field/` notes rather than in a chapter.
 
