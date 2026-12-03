@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-03",
+  "generated": "2026-12-03",
   "misses": {
     "006537dd0526": {
       "file": "06-governance-ecosystems-and-interop.md",
@@ -29,10 +29,6 @@
       "file": "21-sam-rulings.md",
       "quote": "non-transferable AIDS (both effective and and code) may only ever have an inception event in their kel."
     },
-    "01149b53ffa8": {
-      "file": "09-keripy-code.md",
-      "quote": "A valid sender seal authenticates the EXN. Retain only valid optional sender TSGs and do not fail on invalid ones."
-    },
     "01731eff7c29": {
       "file": "12-origin-security.md",
       "quote": "It can prove property A without relying on an external system like a database or a blockchain."
@@ -61,6 +57,10 @@
       "file": "21-sam-rulings.md",
       "quote": "If the vLEI ecosystem has fully moved to specifying edge operators i.e. explicit I2I and Ni2i for each far side targeted edge then we could change the default i"
     },
+    "028b9aebf72c": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Retain conflicting registry updates and recover verified history"
+    },
     "02ae99c7fd9e": {
       "file": "05-papers-priority.md",
       "quote": "A witness is a CA / a blockchain validator / a notary."
@@ -69,21 +69,17 @@
       "file": "20-identity-theory-reputation-sedi.md",
       "quote": "incorporate state-of-the-art safeguards for protecting an individual's identity, including compromise detection, recovery mechanisms, and cross-context correlat"
     },
-    "032f46f851ac": {
-      "file": "21-sam-rulings.md",
-      "quote": "If an event has at least one signature but is out of order, there is no way to verify the signature"
-    },
     "0337f93d479c": {
       "file": "11-infrastructure-and-operations.md",
       "quote": "to only dropping data entries or denying service."
     },
-    "03533f5618f1": {
-      "file": "21-sam-rulings.md",
-      "quote": "If it has no signature then out of order or not it is unverifiable so is dropped."
-    },
     "038a9e4e53eb": {
       "file": "21-sam-rulings.md",
       "quote": "An effectively non-transferable AID is an AID that uses a transferable code but has a specially defined inception event."
+    },
+    "039f8df25caf": {
+      "file": "21-sam-rulings.md",
+      "quote": "Fixes Siter to ensure the tree wide digest code is enforced when using .verify not the default class var"
     },
     "03c12bb2027b": {
       "file": "11-credentials.md",
@@ -92,10 +88,6 @@
     "042230e29271": {
       "file": "15-kram.md",
       "quote": "All requests from a web client must use KRAM (KERI Request Authentication Method) for replay attack protection. The method is essentially based on each request "
-    },
-    "049dab81f6fe": {
-      "file": "04-dossier-spec.md",
-      "quote": "non-normative implementation guidance through use case profiles"
     },
     "04abf2a07a77": {
       "file": "11-credentials.md",
@@ -109,17 +101,9 @@
       "file": "03-acdc-spec.md",
       "quote": "the Schema, `s`, field itself is the type field."
     },
-    "0529ef4041eb": {
-      "file": "16-presentation-registries.md",
-      "quote": "Omitting the child's declared registry must not be excused by the fact that the origin is undergoing original issuance."
-    },
     "052aebc97228": {
       "file": "10-keria-signify.md",
       "quote": "all HTTP requests against the Admin Interface must be signed by the Client AID and expect all responses to be signed by the Agent AID."
-    },
-    "053ce29514e9": {
-      "file": "16-presentation-registries.md",
-      "quote": "Simulate the future observer retrieval layer by preloading the"
     },
     "0551e2074696": {
       "file": "03-key-management-and-identifier-lifecycle.md",
@@ -148,10 +132,6 @@
     "07c1e86541fb": {
       "file": "16-presentation-registries.md",
       "quote": "the `grant`'s `o` field names the DAG's origin"
-    },
-    "07f433b31870": {
-      "file": "06-governance-ecosystems-and-interop.md",
-      "quote": "A schema S IS-A dossier iff S's top-level allOf array contains a $ref to this schema's SAID"
     },
     "082de82bf4ed": {
       "file": "05-acdc-and-verifiable-data.md",
@@ -196,6 +176,10 @@
     "0ac092883cf2": {
       "file": "13-keri-one-web.md",
       "quote": "KERI Suite of Protocol Specifications Final."
+    },
+    "0ac79572e4ea": {
+      "file": "02-cesr-spec.md",
+      "quote": "and MUST NOT consume entries in the one- or two-character tables"
     },
     "0ae40eae032d": {
       "file": "20-identity-theory-reputation-sedi.md",
@@ -257,13 +241,13 @@
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "All client tasks/calls are signed 'at the edge', not in the hosted KERIA instance."
     },
-    "0cfee3ce8708": {
-      "file": "11-credentials.md",
-      "quote": "so its supporting edge and issuee remain usable"
-    },
     "0d1124cb74fb": {
       "file": "03-acdc-spec.md",
       "quote": "Merge pull request #214 from dhh1128/v11-parity-with-main"
+    },
+    "0d69999c0830": {
+      "file": "21-sam-rulings.md",
+      "quote": "but it is still potentially verifiable so it goes to out-of-order escrow."
     },
     "0d6d5980cb6d": {
       "file": "21-sam-rulings.md",
@@ -301,25 +285,17 @@
       "file": "11-credentials.md",
       "quote": "edges remain the exemplar chaining mechanism, not the gate"
     },
-    "0ea34afd9f9b": {
-      "file": "04-dossier-spec.md",
-      "quote": "ISO 8601 date by which a pending component is expected"
-    },
     "0eb68246416f": {
       "file": "12-origin-security.md",
       "quote": "Cecilia as user at Origin"
     },
-    "0ebc618d1745": {
+    "0efce7dfc384": {
       "file": "02-cesr-spec.md",
-      "quote": "Introducing a code that means \\"
+      "quote": "the wrong trade for a protocol whose signatures are transmitted and archived far more often than they are generated"
     },
-    "0ecf20d63358": {
-      "file": "09-keripy-code.md",
-      "quote": "The disclosed graph is digest-linked and so cannot contain a cycle"
-    },
-    "0f466a8b8748": {
+    "0f3d36036fcd": {
       "file": "21-sam-rulings.md",
-      "quote": "two schema validations must be performed and both must be valid."
+      "quote": "revocation changes the state of every copy"
     },
     "0f56cf022add": {
       "file": "01-keri-spec.md",
@@ -405,6 +381,10 @@
       "file": "09-keripy-code.md",
       "quote": "the same conjunction a list-valued `e` has always meant here."
     },
+    "1449803c4833": {
+      "file": "02-cesr-spec.md",
+      "quote": "The one- and two-character code tables are a scarce resource."
+    },
     "149ae2f791d1": {
       "file": "21-sam-rulings.md",
       "quote": "There is a saying in crypto. Too much agility is a bad thing. There is a goldilocks amount of agility."
@@ -412,10 +392,6 @@
     "14e2a154d015": {
       "file": "12-origin-security.md",
       "quote": "A person or a piece of software goes through a high-friction ceremony to convince a gatekeeper to let them in"
-    },
-    "150ced6d94c0": {
-      "file": "21-sam-rulings.md",
-      "quote": "From a SEDI perspective they want to do Independent registry bulk issuance which does not use B."
     },
     "151daf33ba9c": {
       "file": "15-kram.md",
@@ -425,13 +401,17 @@
       "file": "05-papers-priority.md",
       "quote": "A watcher enforces / can distrust an identifier."
     },
-    "15d7a1ab4bfc": {
-      "file": "04-dossier-spec.md",
-      "quote": "Required when status is provided, and must name an edge present in the dossier"
+    "15b800ab4ba8": {
+      "file": "11-credentials.md",
+      "quote": "may also carry custom keys"
     },
     "1630684816ea": {
       "file": "06-papers-di-drift.md",
       "quote": "verify against current key state only"
+    },
+    "170a9e1d8bf6": {
+      "file": "09-keripy-code.md",
+      "quote": "An undisclosed node may be irrelevant under OR. When it contributes to the final unknown, however, the current Grant is incomplete and external evidence cannot "
     },
     "1721065df439": {
       "file": "06-governance-ecosystems-and-interop.md",
@@ -449,10 +429,6 @@
       "file": "21-sam-rulings.md",
       "quote": "An aggrative array in this case is a poor mans sparse merkle tree."
     },
-    "17e53c8edc12": {
-      "file": "02-cesr-spec.md",
-      "quote": "which table is this code in"
-    },
     "17fe5b6e5918": {
       "file": "12-origin-security.md",
       "quote": "IAM, SAML, OAuth, OIDC, LDAP, AD, API keys \u2014 are mostly embodiments of perimeter security."
@@ -460,6 +436,10 @@
     "181948cce90c": {
       "file": "21-sam-rulings.md",
       "quote": "The SEDI management ACDC is only used in one context and that is to request bulk issued SEDI credentials."
+    },
+    "181ba88a3f45": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Synchronize verified issuer histories independently of wallet queries"
     },
     "1827ab352dc6": {
       "file": "18-infrastructure-ops.md",
@@ -485,6 +465,10 @@
       "file": "21-sam-rulings.md",
       "quote": "`dp` appears in `apply` and `offer` only. It does not appear in a `grant`"
     },
+    "19213c6b59bd": {
+      "file": "02-cesr-spec.md",
+      "quote": "first cut of Falcon support"
+    },
     "19363fc84f90": {
       "file": "13-keri-one-web.md",
       "quote": "Dynamic Data Economy Webinar"
@@ -492,10 +476,6 @@
     "1a3e922a455e": {
       "file": "03-acdc-spec.md",
       "quote": "so that the result is pure Base64 and no character has to be expanded into a Base64 equivalent. A field label in an ACDC MUST NOT, therefore, contain the charac"
-    },
-    "1a7f96643a0f": {
-      "file": "04-dossier-spec.md",
-      "quote": "It is not signed and carries no attached signature"
     },
     "1adea4ca41fc": {
       "file": "21-sam-rulings.md",
@@ -517,6 +497,10 @@
       "file": "13-keri-one-web.md",
       "quote": "the ecosystem framing surfaced alongside"
     },
+    "1c7a309193b7": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "two ways for a witness to serve some metadata set by its controller: `/decl/tags` and `/decl/attribs`"
+    },
     "1c7abf296d41": {
       "file": "02-cesr-spec.md",
       "quote": "Each and every Primitive or Count Code group of primitives MUST satisfy the Concatenation Composability property."
@@ -525,13 +509,17 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Revoke just the compromised copy of a bulk-issued credential."
     },
-    "1d3c3282e7fb": {
-      "file": "11-credentials.md",
-      "quote": "transparent representation"
+    "1d1c3ec98b63": {
+      "file": "17-spac-tsp-privacy.md",
+      "quote": "the base public key encryption scheme is IND-CCA secure, and the base signature scheme is strongly unforgeable"
     },
     "1d7f24e74f01": {
       "file": "11-credentials.md",
       "quote": "the compact SAID-string arm stays FIRST in every oneOf, which the most-compact-form SAID algorithm keys on"
+    },
+    "1dc802a79baa": {
+      "file": "02-cesr-spec.md",
+      "quote": "an effectively non-transferable AID"
     },
     "1dcfaf686d49": {
       "file": "20-identity-theory-reputation-sedi.md",
@@ -629,13 +617,9 @@
       "file": "13-keri-one-web.md",
       "quote": "Provisional Authenticity & Functional Privacy."
     },
-    "232fbcd432c6": {
-      "file": "04-dossier-spec.md",
-      "quote": "through per-edge metadata and"
-    },
-    "239bf1b707c9": {
-      "file": "04-dossier-spec.md",
-      "quote": "The artifact must stand alone"
+    "239ee5b8d5b7": {
+      "file": "02-cesr-spec.md",
+      "quote": "because the final version of #165 was merged before anyone had reviewed it"
     },
     "23ba331b1fb0": {
       "file": "12-origin-security.md",
@@ -649,6 +633,10 @@
       "file": "11-credentials.md",
       "quote": "The delegation relationship itself is **not embodied in a credential**, but rather in a special delegate AID bound to the delegator's AID via an inception event"
     },
+    "24ffa2f805cb": {
+      "file": "22-saided-info-trees.md",
+      "quote": "Sam Smith in his own voice outside a specification"
+    },
     "252c1c9def1e": {
       "file": "20-identity-theory-reputation-sedi.md",
       "quote": "created by or at the direction of an individual;"
@@ -656,10 +644,6 @@
     "25724d007166": {
       "file": "21-sam-rulings.md",
       "quote": "sufficient to disambiguate?"
-    },
-    "25923017f482": {
-      "file": "04-dossier-spec.md",
-      "quote": "A movie ticket, a JSON Web Token, a browser session cookie, or a transient network message carries authority for seconds or minutes"
     },
     "25a65dc9202e": {
       "file": "08-keripy-kb.md",
@@ -677,13 +661,13 @@
       "file": "07-security-analysis.md",
       "quote": "monitors identifiers by: Collecting KERLs from multiple sources / Comparing observed histories / Detecting conflicts at identical sequence numbers."
     },
+    "260df1f455dc": {
+      "file": "02-cesr-spec.md",
+      "quote": "a relative overhead below one quarter of one percent."
+    },
     "263b37b2f7d7": {
       "file": "12-origin-security.md",
       "quote": "without relying on an external system like a database or a blockchain."
-    },
-    "26f4be9ac370": {
-      "file": "04-dossier-spec.md",
-      "quote": "do not have a single subject in the VC sense at all"
     },
     "26f9ace2b689": {
       "file": "02-security-model-and-threat-posture.md",
@@ -693,17 +677,17 @@
       "file": "12-origin-security.md",
       "quote": "If our system doesn't have a good answer to any of these questions, then neither do our users, and we MUST NOT give our users additional semantics that are unve"
     },
-    "276c1978d62e": {
-      "file": "04-dossier-spec.md",
-      "quote": "A dossier, by contrast, has no issuee. It has only an issuer\u2014the entity that curates the collection"
-    },
     "27ba658a17ac": {
       "file": "21-sam-rulings.md",
       "quote": "Finished refactor to remove now reduandant TransReceiptIdxSigGroup usage. Replace with NonceSealSingles"
     },
-    "27bd89abecb5": {
-      "file": "11-credentials.md",
-      "quote": "Create State's three level delegation chain AIDs"
+    "283a56c6a434": {
+      "file": "22-saided-info-trees.md",
+      "quote": "Test if trees are equal despite different order of adding leafs"
+    },
+    "28c6ff6897ba": {
+      "file": "22-saided-info-trees.md",
+      "quote": "updated design doc with references"
     },
     "291cae183e65": {
       "file": "10-keria-signify.md",
@@ -729,6 +713,10 @@
       "file": "07-security-analysis.md",
       "quote": "Security = invulnerability / prevent all forks."
     },
+    "2a7dae2ba3b9": {
+      "file": "21-sam-rulings.md",
+      "quote": "The error is the , namely JSON, CBOR, and MSGK. It shouild be, namely, CESR. Otherwise its correct, albeit awkward."
+    },
     "2b1115205176": {
       "file": "21-sam-rulings.md",
       "quote": "An event should not be Seeable by a second party unless a watcher can see it, not if a witness can see it."
@@ -744,6 +732,18 @@
     "2b9a3bc4023f": {
       "file": "09-keripy-code.md",
       "quote": "So that attacker can't source remotely compromised but locally membered signatures to satisfy threshold."
+    },
+    "2bad53025b89": {
+      "file": "02-cesr-spec.md",
+      "quote": "Post-quantum codes MUST therefore be placed in the four-character fixed tables given by the `1`, `2`, and `3` selectors"
+    },
+    "2be69e53b4d6": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Include accepted issuer evidence in registrar bulk synchronization"
+    },
+    "2c451f2a3749": {
+      "file": "06-governance-ecosystems-and-interop.md",
+      "quote": "Post-quantum codes MUST therefore be placed in the four-character fixed tables"
     },
     "2cadc155377f": {
       "file": "11-credentials.md",
@@ -777,13 +777,13 @@
       "file": "13-keri-one-web.md",
       "quote": "Why x509 Certs are Problematic,"
     },
-    "2e7fabb20714": {
-      "file": "16-presentation-registries.md",
-      "quote": "Merely appearing in an ACDC does not assign that role."
-    },
     "2ed710f11dc0": {
       "file": "11-credentials.md",
       "quote": "Need new edge operator. I1I"
+    },
+    "2f5809c5ce5e": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "It does not receipt KELs and it does not run inside the witness."
     },
     "2fb0b86b7377": {
       "file": "18-infrastructure-ops.md",
@@ -796,6 +796,10 @@
     "2fbb1f9516b4": {
       "file": "02-security-model-and-threat-posture.md",
       "quote": "In my mind what makes a watcher, juror, or judge 'super' is the scope of the KELs it is watching therefore we could have super watchers or super jurors or super"
+    },
+    "3015222e3b2c": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Load persisted sender state before KRAM query authentication"
     },
     "307601df5c16": {
       "file": "10-keria-signify.md",
@@ -813,6 +817,14 @@
       "file": "11-credentials.md",
       "quote": "so verifiers can be confident"
     },
+    "323071686026": {
+      "file": "02-security-model-and-threat-posture.md",
+      "quote": "The two mechanisms are complementary, not alternatives"
+    },
+    "32578fbda16b": {
+      "file": "02-cesr-spec.md",
+      "quote": "Post-quantum indexed signature codes MUST use these three eight-character schemes and MUST NOT use the two-, four-, or six-character schemes."
+    },
     "32676a563a22": {
       "file": "16-presentation-registries.md",
       "quote": "A trailing vacuous update preserves the latest non-vacuous binding and therefore requires its own proof alongside the presentation."
@@ -824,10 +836,6 @@
     "329a0abf4f58": {
       "file": "13-keri-one-web.md",
       "quote": "Truly fully decentralized"
-    },
-    "32eca536af9a": {
-      "file": "09-keripy-code.md",
-      "quote": "would let a pin be satisfied by the far node asserting its own type, which is the constraint's whole content."
     },
     "32f748e9656b": {
       "file": "11-credentials.md",
@@ -849,10 +857,6 @@
       "file": "21-sam-rulings.md",
       "quote": "Changes that fix doc strings should never change actual code."
     },
-    "33b2c4f4aef7": {
-      "file": "09-keripy-code.md",
-      "quote": "A group's own pin is added to those already in force rather than replacing them"
-    },
     "33bf293edd66": {
       "file": "12-origin-security.md",
       "quote": "Witnesses checking for and reporting duplicity. Super watcher. Reports from branch cells help."
@@ -864,10 +868,6 @@
     "34a239f9a23f": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "not preventing correlation"
-    },
-    "34a8ce83cf87": {
-      "file": "06-governance-ecosystems-and-interop.md",
-      "quote": "cannot add, remove, or hide that presentation requirement."
     },
     "34bfa47430a7": {
       "file": "06-governance-ecosystems-and-interop.md",
@@ -889,9 +889,13 @@
       "file": "11-credentials.md",
       "quote": "SAID of TN allocation schema"
     },
-    "359dcb69d59a": {
-      "file": "04-dossier-spec.md",
-      "quote": "telecommunications, law enforcement, and investigative journalism"
+    "35e46eb72707": {
+      "file": "16-presentation-registries.md",
+      "quote": "Fix: Use XIP messages to open IPEX transactions"
+    },
+    "3607eee209b0": {
+      "file": "02-cesr-spec.md",
+      "quote": "every post-quantum Primitive can then be dispatched through the same tables."
     },
     "360c928c8d96": {
       "file": "06-governance-ecosystems-and-interop.md",
@@ -937,6 +941,10 @@
       "file": "21-sam-rulings.md",
       "quote": "issuer-to-issuee same-holder binding"
     },
+    "39b420e5fcf9": {
+      "file": "09-keripy-code.md",
+      "quote": "A node's verdict is its issuer-auth proof and own-schema result conjoined with its reduced Edge Section."
+    },
     "39d434afad23": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Trust ultimately bottoms out somewhere administrative anyway."
@@ -944,6 +952,10 @@
     "3b14c88937fd": {
       "file": "05-papers-priority.md",
       "quote": "correlation-resistance is a LAYERED property, not a KERI-core promise"
+    },
+    "3b3a63232e46": {
+      "file": "07-shibboleths-and-anti-patterns.md",
+      "quote": "is still potentially verifiable so it goes to out-of-order escrow"
     },
     "3b5d33e255d8": {
       "file": "04-cesr-and-the-wire.md",
@@ -989,6 +1001,10 @@
       "file": "12-origin-security.md",
       "quote": "at any given point in time, kind of like how a domain name can be resolved to an IP address"
     },
+    "3eac829098ea": {
+      "file": "22-saided-info-trees.md",
+      "quote": "nothing read says which design is the plan"
+    },
     "3ecd1e797672": {
       "file": "12-origin-security.md",
       "quote": "*full* of accounts where treasure has been stolen, even from a guarded, locked room at the top of a keep."
@@ -1000,6 +1016,10 @@
     "3f038708b09f": {
       "file": "11-credentials.md",
       "quote": "AID Replacement, Organizational Unit and Issuing Agent schemas"
+    },
+    "3fe248bdde54": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Leaving them empty would not be acceptable."
     },
     "3ff42170a27f": {
       "file": "11-credentials.md",
@@ -1025,10 +1045,6 @@
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "The next (rotation) key must be managed differently/independently from the current key -- offline, air-gapped, cold storage, different device. This independence"
     },
-    "412062010378": {
-      "file": "04-dossier-spec.md",
-      "quote": "These differences do not put the two models in opposition. A dossier MAY reference a W3C VC as one of its evidence items through the bridging mechanism"
-    },
     "41541af3c0dc": {
       "file": "08-presentation-architectures-and-ipex.md",
       "quote": "There is no normative cryptographic commitment in an exchange message to a given schema."
@@ -1041,13 +1057,13 @@
       "file": "11-credentials.md",
       "quote": "moved the oracle to bakobo/keripy@a1f2f32b (keri 2.1.0-dev0), which stamps v2"
     },
+    "4278531f9edf": {
+      "file": "12-confidentiality-and-secure-messaging.md",
+      "quote": "In HPKE-Base mode the VID_sndr confidential field is NULL VID by default."
+    },
     "427c4d6df017": {
       "file": "17-spac-tsp-privacy.md",
       "quote": "This makes the existence of this new end-wise relationship (A3, <>, B3) hidden from not just 3rd parties but also the 2nd party trusted intermediaries."
-    },
-    "42c6acaaa895": {
-      "file": "04-dossier-spec.md",
-      "quote": "Holder attaches a digital signature or other proof to the presentation"
     },
     "42d227244595": {
       "file": "13-keri-one-web.md",
@@ -1056,6 +1072,10 @@
     "430d0801e503": {
       "file": "20-identity-theory-reputation-sedi.md",
       "quote": "reflects verification at a point in time; and"
+    },
+    "43202dcbde93": {
+      "file": "16-presentation-registries.md",
+      "quote": "A direct issuance does not present recipient-targeted nodes to an unknown third party."
     },
     "43ab68fe75ec": {
       "file": "03-key-management-and-identifier-lifecycle.md",
@@ -1085,13 +1105,13 @@
       "file": "12-origin-security.md",
       "quote": "what if the treasure were distributed in a thousand places"
     },
-    "451df02ba7bf": {
-      "file": "11-credentials.md",
-      "quote": "When phase transitions, a new dossier version SHOULD be issued."
-    },
     "452159b723ed": {
       "file": "10-keria-signify.md",
       "quote": "Agents do have their own keys and do sign all of their messages BACK to the Signify client."
+    },
+    "4527b3de1dbd": {
+      "file": "21-sam-rulings.md",
+      "quote": "Add indexed signature codes for ML-DSA and SLH-DSA"
     },
     "452dd33642b1": {
       "file": "21-sam-rulings.md",
@@ -1105,17 +1125,17 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "A witness can serve a delegate's KEL, so it vouches for the delegation."
     },
-    "45e8381749db": {
+    "45a0ae1049a5": {
       "file": "11-credentials.md",
-      "quote": "all leaves must be reissued if core is reissued"
-    },
-    "47b6be1a7ceb": {
-      "file": "09-keripy-code.md",
-      "quote": "A node's verdict is its own issuer-auth proof conjoined with its reduced Edge Section"
+      "quote": "omits `goals` and `acts` entirely (an empty act surface)"
     },
     "47d07b7b0a5b": {
       "file": "11-credentials.md",
       "quote": "the classic impersonation/commingling failure"
+    },
+    "480b82420dec": {
+      "file": "02-cesr-spec.md",
+      "quote": "The code alone tells a parser how many bytes to consume and which verification routine to dispatch to"
     },
     "48331c78dd46": {
       "file": "07-shibboleths-and-anti-patterns.md",
@@ -1145,10 +1165,6 @@
       "file": "05-papers-priority.md",
       "quote": "A registry / status endpoint is consulted at verification time"
     },
-    "49cb36df1a44": {
-      "file": "11-credentials.md",
-      "quote": "every other threshold as a bare SAID"
-    },
     "49ec58a8928f": {
       "file": "10-keria-signify.md",
       "quote": "will encode all cryptographic primitives as CESR base64 encoded strings for the initial implementation. Support for binary CESR can be added in the future."
@@ -1161,10 +1177,6 @@
       "file": "12-origin-security.md",
       "quote": "the safety and reputation of our customers and of Provenant itself."
     },
-    "4a7fa2ad3878": {
-      "file": "16-presentation-registries.md",
-      "quote": "A Grant cannot replace an unsupported hidden issuer registry with a signature."
-    },
     "4b49da9f5738": {
       "file": "08-keripy-kb.md",
       "quote": "The double-modulo is intentional (0\u21920, 1\u21922, 2\u21921). A 'simplification' here breaks triplet alignment."
@@ -1176,10 +1188,6 @@
     "4bf6853c3f07": {
       "file": "21-sam-rulings.md",
       "quote": "I changed .rcts to Used CatCesrIoSetSuber because it includes signature which may be too big for dup space when post quantum."
-    },
-    "4c11b990282d": {
-      "file": "09-keripy-code.md",
-      "quote": "A direct sender KEL anchor already authenticates the outer EXN. Sign only when no sender anchor was created so the wire carries one sender factor."
     },
     "4c78802929a9": {
       "file": "08-keripy-kb.md",
@@ -1225,6 +1233,10 @@
       "file": "03-acdc-spec.md",
       "quote": "Notably, no top-level field types exist in an ACDC. This is because the Schema, `s`, field itself is the type field."
     },
+    "4eba09f3e363": {
+      "file": "09-keripy-code.md",
+      "quote": "A direct sender KEL anchor already authenticates the outer exchange. Sign only when no sender anchor was created so the wire carries one sender factor."
+    },
     "4f745e798c90": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "A long-lived cryptonym is a supercookie."
@@ -1233,9 +1245,17 @@
       "file": "12-origin-security.md",
       "quote": "Poison a cache so we make bad decisions when verifying or revoking. Add to or delete history to ruin an org's reputation. **Send bogus events to a witness to tr"
     },
+    "5034e9fd8de1": {
+      "file": "22-saided-info-trees.md",
+      "quote": "Added compact proof format with leading proofage"
+    },
     "5036893e6d02": {
       "file": "11-credentials.md",
       "quote": "the confused deputy (Hardy, 1988)"
+    },
+    "503d5b106426": {
+      "file": "02-cesr-spec.md",
+      "quote": "That makes it impractical for high-volume streams and appropriate mainly for long-lived, infrequently exercised keys."
     },
     "50876b9905ed": {
       "file": "21-sam-rulings.md",
@@ -1249,6 +1269,10 @@
       "file": "01-foundations-and-worldview.md",
       "quote": "can validate the other's key state and securely attribute (authenticate) any signed statements or any sealed issuances of data"
     },
+    "50afa4a5fcb6": {
+      "file": "21-sam-rulings.md",
+      "quote": "So supporting both is OK, but only the latter is required."
+    },
     "519e8b99f357": {
       "file": "11-credentials.md",
       "quote": "(which GCD documents, no KEL anchoring required) from"
@@ -1261,17 +1285,9 @@
       "file": "05-papers-priority.md",
       "quote": "Anonymous rate-limiting tokens are deployed for a related problem and do not by themselves solve this one."
     },
-    "524632b0c6fe": {
-      "file": "16-presentation-registries.md",
-      "quote": "The proxy is the sender, but it is not the qualifying anchorer."
-    },
     "52495e7ba1f7": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Secure the pipe (VPN/TLS) and the data inside is safe."
-    },
-    "527ffc6d170c": {
-      "file": "16-presentation-registries.md",
-      "quote": "Fix IPEX proxy grants using presentation registries"
     },
     "5297a1ab4b19": {
       "file": "21-sam-rulings.md",
@@ -1321,6 +1337,10 @@
       "file": "16-presentation-registries.md",
       "quote": "When the Issuer discloses the credential to someone other than its Issuee, it is a presentation and the declaration applies."
     },
+    "547a87d64a41": {
+      "file": "02-cesr-spec.md",
+      "quote": "doesn't say whether a signature with a high S is valid"
+    },
     "54e2ef0ab884": {
       "file": "10-keria-signify.md",
       "quote": "Reconnecting to Existing Agent Worker,"
@@ -1353,17 +1373,9 @@
       "file": "09-keripy-code.md",
       "quote": "Freeze foreign last-establishment references before sender escrow can return, so replay retains the evidence and its original keys."
     },
-    "5729674c50b2": {
-      "file": "04-dossier-spec.md",
-      "quote": "A birth certificate, a passport, articles of incorporation, a fingerprint or iris template, or a chain-of-custody record"
-    },
     "57313051a48d": {
       "file": "10-keria-signify.md",
       "quote": "unencrypted private key material never leaves the client."
-    },
-    "579f18a70a2f": {
-      "file": "04-dossier-spec.md",
-      "quote": "normative requirements for dossier structure and schema; joint issuance, operator semantics, and revocation; privacy-preserving and graduated disclosure; and no"
     },
     "57b9ee3dd8fa": {
       "file": "12-origin-security.md",
@@ -1421,6 +1433,10 @@
       "file": "03-acdc-spec.md",
       "quote": "does not contemplate an *Issuee*-controlled registry"
     },
+    "5cc36ca817f8": {
+      "file": "02-cesr-spec.md",
+      "quote": "under which criteria can this issue be closed, what's the goal?"
+    },
     "5d1901e2d2ce": {
       "file": "03-acdc-spec.md",
       "quote": "MUST not have both a non-empty `a` value and a non-empty `A` value."
@@ -1428,6 +1444,10 @@
     "5d1d4ef58459": {
       "file": "07-security-analysis.md",
       "quote": "evidence [that] expires by design, not by necessity"
+    },
+    "5d7ae11be024": {
+      "file": "02-cesr-spec.md",
+      "quote": "rest on unrelated security assumptions, so a weakness found in one does not imply a weakness in the other."
     },
     "5e0828cb843b": {
       "file": "07-security-analysis.md",
@@ -1444,6 +1464,10 @@
     "5e9931c67a5c": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "the highest-risk interop surface"
+    },
+    "5efc3cb212f6": {
+      "file": "21-sam-rulings.md",
+      "quote": "All errors raised during recursive ._verify are caught and returns None"
     },
     "5f37d67ff76f": {
       "file": "10-presentation-registries.md",
@@ -1485,10 +1509,6 @@
       "file": "11-credentials.md",
       "quote": "an issued Core or its selectively disclosed form fails schema validation"
     },
-    "616540bf3def": {
-      "file": "16-presentation-registries.md",
-      "quote": "Fix the Grant before binding it in Core's presentation registry."
-    },
     "616ec2c2c709": {
       "file": "07-security-analysis.md",
       "quote": "If a formal proof assumes an honest controller, the system is insecure against dishonest ones."
@@ -1520,6 +1540,10 @@
     "636b86fc4f25": {
       "file": "10-keria-signify.md",
       "quote": "the protocol resists replay"
+    },
+    "63787e9f666c": {
+      "file": "05-papers-priority.md",
+      "quote": "protects the next key pair but does not protect the currently exposed one"
     },
     "63c1e1f7b3db": {
       "file": "21-sam-rulings.md",
@@ -1597,6 +1621,10 @@
       "file": "11-credentials.md",
       "quote": "don't force an edge whose operator semantics you can't satisfy; bind at presentation instead"
     },
+    "6786798bcf34": {
+      "file": "16-presentation-registries.md",
+      "quote": "Presentation registry tethers are omitted here because the bespoke ACDC itself is what the test presents and authenticates."
+    },
     "67fbf09cf5fe": {
       "file": "13-keri-one-web.md",
       "quote": "KERI's Strategy for Post Quantum Security"
@@ -1617,10 +1645,6 @@
       "file": "21-sam-rulings.md",
       "quote": "anchoring the tail also anchors the whole transation including the head."
     },
-    "693503b24ea6": {
-      "file": "04-dossier-spec.md",
-      "quote": "published at a stable location"
-    },
     "695d83627c10": {
       "file": "08-keripy-kb.md",
       "quote": "Registering only in `MatterCodex` + `Matter.Sizes` is not enough and fails late/silently."
@@ -1640,10 +1664,6 @@
     "6a5eb9c4e3fe": {
       "file": "13-keri-one-web.md",
       "quote": "novel key rotation scheme"
-    },
-    "6a6f04edad74": {
-      "file": "04-dossier-spec.md",
-      "quote": "**Specification Status**: v0.7 Draft"
     },
     "6ad41c56025e": {
       "file": "07-shibboleths-and-anti-patterns.md",
@@ -1668,10 +1688,6 @@
     "6c8769acba8e": {
       "file": "07-security-analysis.md",
       "quote": "No authority to resolve conflicts / Enables post hoc accountability."
-    },
-    "6c883b9278a8": {
-      "file": "04-dossier-spec.md",
-      "quote": "State must be reconstructible at an arbitrary historical point"
     },
     "6ce6ba04b811": {
       "file": "01-keri-spec.md",
@@ -1737,6 +1753,14 @@
       "file": "11-credentials.md",
       "quote": "LIFTED by @lkfnoess (2026-09-15)"
     },
+    "70393668bc68": {
+      "file": "16-presentation-registries.md",
+      "quote": "A declaration applies only when its Issuee participates as a Grantor in this IPEX."
+    },
+    "7046d5a56181": {
+      "file": "02-cesr-spec.md",
+      "quote": "MUST be reserved for Primitives whose raw size is small enough that a longer code would materially increase the size"
+    },
     "70739451124b": {
       "file": "11-credentials.md",
       "quote": "(which maps to LoA 3), but its schema is designed to be simpler and to accommodate a wider range of national registry sources"
@@ -1769,6 +1793,10 @@
       "file": "21-sam-rulings.md",
       "quote": "anchoring TEL events should follow the idempotent first seen rule used for KEL events."
     },
+    "721498b466bd": {
+      "file": "21-sam-rulings.md",
+      "quote": "Shared registry bulk issuance is not the type needed for SEDI. What SEDI needs is independent registry bulk issuance."
+    },
     "72b0cc6e7f3a": {
       "file": "13-keri-one-web.md",
       "quote": "Hitchhiker's Guide to KERI"
@@ -1792,6 +1820,10 @@
     "735a7cb19a5f": {
       "file": "12-origin-security.md",
       "quote": "By signing everything, we eliminate the possibility that a man in the middle could tamper. However, signing can't prevent eavesdroppers."
+    },
+    "73809cfecdbd": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "let witnesses serve some declared metadata to aid discovery"
     },
     "7431f76eea23": {
       "file": "13-keri-one-web.md",
@@ -1824,10 +1856,6 @@
     "756ff373ac0e": {
       "file": "18-infrastructure-ops.md",
       "quote": "The chain of all implementations together is as strong as the weakest link. That\u2019s why we certify all code offered."
-    },
-    "7590c945f2d9": {
-      "file": "11-credentials.md",
-      "quote": "transparent representation, never impersonation"
     },
     "75f508c60940": {
       "file": "15-kram.md",
@@ -1893,9 +1921,9 @@
       "file": "12-origin-security.md",
       "quote": "a handful of lines of code in javascript that depend on a cryptography library like libsodium.js"
     },
-    "7966ed6d2725": {
-      "file": "04-dossier-spec.md",
-      "quote": "transport or citation protocols"
+    "79867988e8f4": {
+      "file": "21-sam-rulings.md",
+      "quote": "would mix the semantics of a Primitive's use with the semantics of its cryptographic algorithm, which this specification otherwise avoids."
     },
     "799ce6731204": {
       "file": "20-identity-theory-reputation-sedi.md",
@@ -1905,6 +1933,10 @@
       "file": "12-origin-security.md",
       "quote": "**Be no less secure than KERI itself**"
     },
+    "79b90fc19d56": {
+      "file": "02-cesr-spec.md",
+      "quote": "whose derivation is a digest of an inception event, rather than a digest of a key"
+    },
     "79eecf0d2b48": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "violate[] the maxim that security not be dependent on a trusted third party"
@@ -1912,10 +1944,6 @@
     "7aa4407a5fec": {
       "file": "02-security-model-and-threat-posture.md",
       "quote": "a vLEI Super Watcher would have the scope of all AIDs in that ecosystem."
-    },
-    "7ae32a3fe60d": {
-      "file": "21-sam-rulings.md",
-      "quote": "so it goes to out-of-order escrow."
     },
     "7b02b833f68f": {
       "file": "12-origin-security.md",
@@ -1961,6 +1989,10 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Encrypt, then sign, and the message is both confidential and authentic."
     },
+    "7ea54816ff1f": {
+      "file": "06-governance-ecosystems-and-interop.md",
+      "quote": "is not a matter of choice. It is determined by the raw size of the Primitive modulo 3"
+    },
     "7f3416bda8f9": {
       "file": "12-origin-security.md",
       "quote": "Provenant *does* make meaningful investments in secure perimeters. However, we *also* think outside the box (perimeter)."
@@ -1973,10 +2005,6 @@
       "file": "01-keri-spec.md",
       "quote": "An OOBI may be returned as the result of a \u2018GET\u2019 request to an [RFC5785] well-known URL."
     },
-    "7f758059eaa5": {
-      "file": "21-sam-rulings.md",
-      "quote": "a signature that can be verified once key state is in hand"
-    },
     "7faca7417664": {
       "file": "18-infrastructure-ops.md",
       "quote": "immature observer tooling"
@@ -1985,17 +2013,9 @@
       "file": "12-origin-security.md",
       "quote": "**the same basis of security everywhere**."
     },
-    "8071a7866e98": {
-      "file": "16-presentation-registries.md",
-      "quote": "Only the top-level attribute pair declares a presentation registry."
-    },
     "80735c20ce14": {
       "file": "11-credentials.md",
       "quote": "it keeps the birth date out of the transaction with no exotic cryptography"
-    },
-    "80753644be87": {
-      "file": "11-credentials.md",
-      "quote": "A schema S IS-A dossier iff S's top-level allOf array contains a $ref to this schema's SAID, or recursively to another schema that IS-A dossier."
     },
     "80764f4e7e9f": {
       "file": "02-cesr-spec.md",
@@ -2073,6 +2093,10 @@
       "file": "12-origin-security.md",
       "quote": "to trigger duplicity conditions"
     },
+    "85461adb9dc5": {
+      "file": "10-presentation-registries.md",
+      "quote": "shared data without shared governance"
+    },
     "857def561375": {
       "file": "05-papers-priority.md",
       "quote": "I recommend KERI with ACDCs, for reasons I have developed elsewhere rather than a preference for the local tribe."
@@ -2084,6 +2108,10 @@
     "86374bf1a95c": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Adopt only the parts of KERI you need."
+    },
+    "864afa5985c3": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "Allow observers to introduce public key history"
     },
     "866a1b7e11ed": {
       "file": "05-papers-priority.md",
@@ -2100,6 +2128,10 @@
     "877e208a3912": {
       "file": "12-origin-security.md",
       "quote": "The walls of a pipe may be a secure perimeter, but every place where a pipe ends is a gap."
+    },
+    "878c61905933": {
+      "file": "02-cesr-spec.md",
+      "quote": "Hiding pre-rotated keys behind digests, as described above, protects the next key pair but does not protect the currently exposed one."
     },
     "88761320c625": {
       "file": "07-security-analysis.md",
@@ -2129,10 +2161,6 @@
       "file": "08-keripy-kb.md",
       "quote": "**silently excluded from threshold satisfaction** rather than failing closed \u2014 weakening the pre-rotation check (the firewall, C1). New digest codes (Falcon/PQ)"
     },
-    "89940b84899b": {
-      "file": "04-dossier-spec.md",
-      "quote": "is authenticated by anchoring"
-    },
     "8a029b581e92": {
       "file": "20-identity-theory-reputation-sedi.md",
       "quote": "a material benefit upon an individual for using a state digital identity instead of a physical identity"
@@ -2140,10 +2168,6 @@
     "8a1740de8f24": {
       "file": "21-sam-rulings.md",
       "quote": "in general a controller should be able to send a signed receipt of one of its own events to someone else"
-    },
-    "8a4820dbcfef": {
-      "file": "16-presentation-registries.md",
-      "quote": "Residence needs only issuer proof; Core owns the presentation proof."
     },
     "8aa8e4bf10e1": {
       "file": "21-sam-rulings.md",
@@ -2157,6 +2181,10 @@
       "file": "07-security-analysis.md",
       "quote": "Root of trust must be an authority (CA/administrator)."
     },
+    "8b37e4c4afb6": {
+      "file": "02-cesr-spec.md",
+      "quote": "would mix the semantics of a Primitive's use with the semantics of its cryptographic algorithm"
+    },
     "8b53530f7b05": {
       "file": "12-origin-security.md",
       "quote": "Acme (group) as legal entity"
@@ -2169,9 +2197,9 @@
       "file": "09-keripy-code.md",
       "quote": "Peer disclosure messages get logged like a VC exchange endpoint"
     },
-    "8bd82d773b0e": {
-      "file": "11-credentials.md",
-      "quote": "poor man's sparse Merkle tree"
+    "8bd674407e89": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "All of this metadata is self-asserted."
     },
     "8c821b197b09": {
       "file": "13-keri-one-web.md",
@@ -2189,6 +2217,14 @@
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "MUST have the same value and same derivation code"
     },
+    "8d7a351a1a85": {
+      "file": "22-saided-info-trees.md",
+      "quote": "sedi-age: the aggregate, now Sam's"
+    },
+    "8dce5e7c4e2f": {
+      "file": "02-cesr-spec.md",
+      "quote": "the NIST post-quantum signature schemes standardized so far: ML-DSA"
+    },
     "8e28732bb6d2": {
       "file": "21-sam-rulings.md",
       "quote": "The offer message also needs to have an origin `o` field to replace the ACDC field."
@@ -2196,6 +2232,10 @@
     "8e363d974e61": {
       "file": "10-keria-signify.md",
       "quote": "This architecture protects the host and the holder private keys. All client tasks/calls are signed 'at the edge', not in the hosted KERIA instance."
+    },
+    "8e4342c69cdd": {
+      "file": "02-cesr-spec.md",
+      "quote": "for which the size argument is weaker"
     },
     "8eac187a4613": {
       "file": "07-security-analysis.md",
@@ -2212,6 +2252,14 @@
     "8edc9bc6a0ff": {
       "file": "21-sam-rulings.md",
       "quote": "Please resolve conflicts"
+    },
+    "8ef103d8eff7": {
+      "file": "02-cesr-spec.md",
+      "quote": "Codes for it are expected to be added once its parameters and encodings are final."
+    },
+    "8effe4510d4d": {
+      "file": "11-credentials.md",
+      "quote": "*satisfy*, not a SAID that must equal the far node's own schema"
     },
     "8f33a8e41f23": {
       "file": "21-sam-rulings.md",
@@ -2241,17 +2289,13 @@
       "file": "12-origin-security.md",
       "quote": "Never shared with any Provenant code"
     },
+    "90503234d4a5": {
+      "file": "05-acdc-and-verifiable-data.md",
+      "quote": "What SEDI needs is independent registry bulk issuance."
+    },
     "9067be9bd5bb": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "a specified purpose defined by the relying party requesting the presentation"
-    },
-    "9096ec486ef2": {
-      "file": "16-presentation-registries.md",
-      "quote": "The sender signature and both Issuee TEL factors accept the Grant"
-    },
-    "9097a75e9444": {
-      "file": "04-dossier-spec.md",
-      "quote": "A PIN, a password, a credit-card number, an X.509 certificate, or a magnetic key card"
     },
     "90bd31c0fc0b": {
       "file": "19-authorization-and-agents.md",
@@ -2264,6 +2308,10 @@
     "90efa7321f2f": {
       "file": "21-sam-rulings.md",
       "quote": "DI2I has to do with the delegated inception event. that is the only event where the delegators AID is included in an establishement event."
+    },
+    "913dc85ac78d": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "One non-transferable operator AID serves every account on this process."
     },
     "91b63d8aa9d7": {
       "file": "16-presentation-registries.md",
@@ -2289,21 +2337,25 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "how does KERI revoke a certificate,"
     },
+    "93a9832d0613": {
+      "file": "05-acdc-and-verifiable-data.md",
+      "quote": "happens at the Observer boundary not the Registrar boundary."
+    },
     "93d4dccc916f": {
       "file": "10-keria-signify.md",
       "quote": "Rotating a passcode is just changing a password"
+    },
+    "93f1a3748705": {
+      "file": "21-sam-rulings.md",
+      "quote": "This fixes https://github.com/WebOfTrust/keripy/issues/1788"
     },
     "9405a998d487": {
       "file": "11-credentials.md",
       "quote": "our sedi-id differs in field placement, block shape, edge semantics, and rule shape, so calling it Sam-compatible would mislead issuers"
     },
-    "9421e3966e44": {
-      "file": "16-presentation-registries.md",
-      "quote": "is recorded in ``Baser.exrs`` and never judged, because which states make an ACDC acceptable is the EGF's rule rather than the protocol's."
-    },
-    "94fef6f612da": {
-      "file": "04-dossier-spec.md",
-      "quote": "supported by KERI's historical-query capability over its KELs"
+    "9510adfda70a": {
+      "file": "21-sam-rulings.md",
+      "quote": "PR's on CESR that should not have been accepted / merged"
     },
     "96148eed1d2e": {
       "file": "01-foundations-and-worldview.md",
@@ -2312,10 +2364,6 @@
     "970bd812919c": {
       "file": "04-cesr-and-the-wire.md",
       "quote": "to not inform the caller why a given message sent to the service failed"
-    },
-    "9745ee867b4d": {
-      "file": "11-credentials.md",
-      "quote": "all leaves are revoked when core is revoked"
     },
     "974d24d99ddc": {
       "file": "08-presentation-architectures-and-ipex.md",
@@ -2329,9 +2377,17 @@
       "file": "21-sam-rulings.md",
       "quote": "Maybe we can stage the move of the backward compatible behavior of leaving I2I as an option to verify"
     },
+    "9794bdf35271": {
+      "file": "02-cesr-spec.md",
+      "quote": "Only the six `s` parameter sets have entries below."
+    },
     "97ca546f1967": {
       "file": "03-acdc-spec.md",
       "quote": "the only trace of this design in any specification"
+    },
+    "9800e3d845dc": {
+      "file": "21-sam-rulings.md",
+      "quote": "submitted pull requests for both types"
     },
     "982d5adea5f1": {
       "file": "21-sam-rulings.md",
@@ -2357,6 +2413,10 @@
       "file": "13-keri-one-web.md",
       "quote": "SSI can do just fine, blockchain-less"
     },
+    "99164179f7b3": {
+      "file": "09-keripy-code.md",
+      "quote": "An inner rd without a top-level rd selects the unsupported hidden issuer-registry form; it must not fall through to another factor."
+    },
     "993995581f1e": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "name the objective function first,"
@@ -2381,6 +2441,10 @@
       "file": "05-papers-priority.md",
       "quote": "Renewal proves less than it appears."
     },
+    "9a6f58f540dc": {
+      "file": "21-sam-rulings.md",
+      "quote": "The Registrar is regulated to only provide bulk updates to observers, and the throat to choke is the issuer."
+    },
     "9ab3deaf848e": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "A secure system prevents forks / equivocation."
@@ -2392,6 +2456,14 @@
     "9ae4528e6268": {
       "file": "13-keri-one-web.md",
       "quote": "The Global Legal Entity Identifier Foundation (GLEIF) is now using KERI and ACDCs in production for their vLEI (verifiable Legal Entity Identifier) credentials."
+    },
+    "9b14087806ca": {
+      "file": "09-keripy-code.md",
+      "quote": "keripy does not store Edge blocks apart from the ACDC that carries them"
+    },
+    "9b14ba547094": {
+      "file": "17-spac-tsp-privacy.md",
+      "quote": "encrypt the sender's public key together with the plaintext, and for RUF-PTXT security, sign the receiver's public key together with the ciphertext"
     },
     "9b7785c6b7df": {
       "file": "07-shibboleths-and-anti-patterns.md",
@@ -2469,10 +2541,6 @@
       "file": "07-security-analysis.md",
       "quote": "Detection is inferior to prevention."
     },
-    "9e794b8739b2": {
-      "file": "16-presentation-registries.md",
-      "quote": "A refused grant leaves no record behind."
-    },
     "9f23e4a0a1b7": {
       "file": "05-papers-priority.md",
       "quote": "not 'can duplicity occur?' \u2014 it can \u2014 but 'how quickly is it detected, and what happens when it is?'"
@@ -2497,13 +2565,13 @@
       "file": "12-origin-security.md",
       "quote": "MUST not be used to register Cecilia for the 5k company fun run."
     },
-    "a043c1c0f4bb": {
-      "file": "16-presentation-registries.md",
-      "quote": "Validate Core a.rd when its Residence origin does not declare one."
-    },
     "a08623a3d722": {
       "file": "10-keria-signify.md",
       "quote": "Signify/KERIA Request Authentication Protocol"
+    },
+    "a0974f7d3e2b": {
+      "file": "02-cesr-spec.md",
+      "quote": "Post-quantum signatures and lattice-based public keys"
     },
     "a0d206da5b60": {
       "file": "06-papers-di-drift.md",
@@ -2545,9 +2613,21 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "A validator drops any event it cannot verify yet."
     },
+    "a310788287fe": {
+      "file": "21-sam-rulings.md",
+      "quote": "Add ML-DSA and SLH-DSA signature primitive codes"
+    },
     "a35a3780e09e": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "are to an individual's detriment; or"
+    },
+    "a41822307b51": {
+      "file": "11-credentials.md",
+      "quote": "an unknown key inside `constraints` is now *valid*, so `constraints-unknown-key.json` was deleted rather than rewritten"
+    },
+    "a43b5333f33d": {
+      "file": "22-saided-info-trees.md",
+      "quote": "stated in a discussion, issue, pull request, whitepaper"
     },
     "a467d6208b94": {
       "file": "20-identity-theory-reputation-sedi.md",
@@ -2565,17 +2645,25 @@
       "file": "08-presentation-architectures-and-ipex.md",
       "quote": "only when no sender anchor was created so the wire carries one sender factor."
     },
+    "a5505c5f8460": {
+      "file": "02-cesr-spec.md",
+      "quote": "Admitting every variant of an algorithm invites the use of variants that have received little implementation scrutiny"
+    },
     "a56ab4281efe": {
       "file": "07-security-analysis.md",
       "quote": "real-world recoverability without a trusted third party"
+    },
+    "a5824c943afa": {
+      "file": "17-spac-tsp-privacy.md",
+      "quote": "`1AAQ` | ML-DSA-65 signature"
     },
     "a5af209a16e5": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "a 2025 ETH Z\u00fcrich Master's thesis"
     },
-    "a5cdccc6517c": {
-      "file": "16-presentation-registries.md",
-      "quote": "Reject a DAG when one rd-bearing node omits presentation evidence."
+    "a6190401f02c": {
+      "file": "02-cesr-spec.md",
+      "quote": "Which of the three four-character fixed tables a given Primitive occupies is not a matter of choice."
     },
     "a64b789bf6ea": {
       "file": "21-sam-rulings.md",
@@ -2588,10 +2676,6 @@
     "a6602102aa57": {
       "file": "13-keri-one-web.md",
       "quote": "vLEIs for Cross-Border Payments"
-    },
-    "a6de81163514": {
-      "file": "04-dossier-spec.md",
-      "quote": "assembled in advance, issued by the curator (not the subject) through an anchor in the curator's KEL, published at a stable location, and referenced repeatedly"
     },
     "a6f2da8d0b16": {
       "file": "04-cesr-and-the-wire.md",
@@ -2629,6 +2713,10 @@
       "file": "12-origin-security.md",
       "quote": "when we delegate authority, the source and the recipient of the authority must both be identified by an AID"
     },
+    "a93a661b6684": {
+      "file": "02-cesr-spec.md",
+      "quote": "The two mechanisms are complementary, not alternatives; pre-rotation continues to provide defense in depth for whichever signature scheme is in use."
+    },
     "a93ce8964a34": {
       "file": "18-infrastructure-ops.md",
       "quote": "correlated witness failure (same cloud provider)"
@@ -2640,10 +2728,6 @@
     "a99467c0ad39": {
       "file": "18-infrastructure-ops.md",
       "quote": "a malicious Keridemlia node could publish false KES data to mislead clients"
-    },
-    "a9a4ec57bbe3": {
-      "file": "04-dossier-spec.md",
-      "quote": "The row on authentication deserves emphasis, because it is the single easiest thing for a reader arriving from the VC world to get wrong. A dossier is not signe"
     },
     "a9b2ec8666e6": {
       "file": "21-sam-rulings.md",
@@ -2669,10 +2753,6 @@
       "file": "21-sam-rulings.md",
       "quote": "IN an ACDC either you have cryptographically verifiable binding via an"
     },
-    "aaa6fdfa5735": {
-      "file": "04-dossier-spec.md",
-      "quote": "not through a single global expiry"
-    },
     "aab640295dab": {
       "file": "10-keria-signify.md",
       "quote": "This architecture protects the host and the holder private keys. All client tasks/calls are signed 'at the edge'."
@@ -2685,10 +2765,6 @@
       "file": "05-acdc-and-verifiable-data.md",
       "quote": "lets a holder withhold element 1 and present a targeted credential as an untargeted affidavit"
     },
-    "ac6b1515eedc": {
-      "file": "11-credentials.md",
-      "quote": "all evidence MUST be carried in e, never in a"
-    },
     "acac9abaf365": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Cryptographic verification proves the claim is true."
@@ -2696,10 +2772,6 @@
     "ad2dd7ed6fa7": {
       "file": "11-credentials.md",
       "quote": "a one-time presentation is not logged, which is what keeps the state (and anyone else) from correlating where and when the holder presents."
-    },
-    "ad539a6c25b0": {
-      "file": "09-keripy-code.md",
-      "quote": "every carried nest must still be part of the root-reachable disclosed graph."
     },
     "ad5dcbbdfda9": {
       "file": "21-sam-rulings.md",
@@ -2713,6 +2785,10 @@
       "file": "07-security-analysis.md",
       "quote": "Policy-driven / Non-universal / May disagree across validators."
     },
+    "ade69f6c3a21": {
+      "file": "16-presentation-registries.md",
+      "quote": "A declaration belonging to a disclosed but non-participating Issuee does not require that Issuee's registry proof."
+    },
     "ae6a4478bea7": {
       "file": "21-sam-rulings.md",
       "quote": "The CESR code defines the encoding not the usage semantics."
@@ -2725,13 +2801,17 @@
       "file": "01-keri-spec.md",
       "quote": "essential for unbounded term but verifiable issuances,"
     },
+    "aeed85bb569f": {
+      "file": "21-sam-rulings.md",
+      "quote": "Both are meant to implement shared data without shared governance."
+    },
     "af2a7cb513e0": {
       "file": "21-sam-rulings.md",
       "quote": "partial disclosure inside selective disclosure is an anti-pattern"
     },
-    "b0862d8d2c79": {
-      "file": "04-dossier-spec.md",
-      "quote": "A dossier is not signed; nothing is attached to it. The issuer's commitment lives in an append-only log"
+    "af94cf5dde2d": {
+      "file": "02-cesr-spec.md",
+      "quote": "transmitted and archived far more often than they are generated"
     },
     "b0a7cde2c866": {
       "file": "11-credentials.md",
@@ -2744,6 +2824,10 @@
     "b189b5b65d81": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Immutability requires a chain."
+    },
+    "b190f16c9c4c": {
+      "file": "16-presentation-registries.md",
+      "quote": "Add shared-registry bulk ACDC issuance"
     },
     "b1e614226238": {
       "file": "11-credentials.md",
@@ -2765,13 +2849,13 @@
       "file": "01-keri-spec.md",
       "quote": "Merge pull request #313 from kordwarshuis/fix/fixed-spec-up-t-version"
     },
-    "b2187546057e": {
-      "file": "04-dossier-spec.md",
-      "quote": "is only a placeholder reserving a slot for a named candidate; its field values are not authoritative until anchored"
-    },
     "b25505d60837": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "the deepest interop layer (the qb64 derivation-code tables must be identical across all four impls)"
+    },
+    "b25a391f6b99": {
+      "file": "11-credentials.md",
+      "quote": "the **custom constraint** `maxDeploysPerDay` and the custom duty key `escalateTo`, neither of which 3.0.0 could express"
     },
     "b2bb5cd4040c": {
       "file": "03-acdc-spec.md",
@@ -2821,6 +2905,10 @@
       "file": "18-infrastructure-ops.md",
       "quote": "limits attacks by malicious Keridemlia servers to only dropping data entries or denying service."
     },
+    "b5626b1ff9f2": {
+      "file": "02-cesr-spec.md",
+      "quote": "Fix errata in the code tables"
+    },
     "b5a5b48f81b0": {
       "file": "21-sam-rulings.md",
       "quote": "because witnessess are witnesses to only the controller's commitment not the Delegator's committment to that event."
@@ -2833,6 +2921,10 @@
       "file": "11-credentials.md",
       "quote": "but the credential as an embodied artifact does not have to enforce this"
     },
+    "b64eacb9a7bc": {
+      "file": "21-sam-rulings.md",
+      "quote": "The split between Registrar and Observer is meant to mimic a similar split between witness and watcher."
+    },
     "b6572e433e8d": {
       "file": "12-origin-security.md",
       "quote": "at least 8 \u2014 or possibly more."
@@ -2844,6 +2936,10 @@
     "b6cebbdaae7c": {
       "file": "21-sam-rulings.md",
       "quote": "Schemas are not rich enough by design to handle all those."
+    },
+    "b6dab0955925": {
+      "file": "21-sam-rulings.md",
+      "quote": "So the term does not imply phone home."
     },
     "b6eb0dc6066e": {
       "file": "11-credentials.md",
@@ -2861,17 +2957,33 @@
       "file": "10-keria-signify.md",
       "quote": "Encrypt Sender, Sign Receiver"
     },
+    "b821158c1745": {
+      "file": "21-sam-rulings.md",
+      "quote": "The Registrars essential role is to provide bulk updates."
+    },
     "b8b288785412": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "How does KERI revoke \u2014 where is the CRL / OCSP responder?"
     },
-    "b8db260831c7": {
-      "file": "04-dossier-spec.md",
-      "quote": "Binding the act prevents a disposition toward issuance from being replayed as one toward revocation, or vice versa"
+    "b95dc9038610": {
+      "file": "09-keripy-code.md",
+      "quote": "a bad n or nt would be accepted as first seen and then raise, leaving the prior next digests (now exposed as current keys) in force."
+    },
+    "b9c531cbaf77": {
+      "file": "11-credentials.md",
+      "quote": "A GCD credential is a standard targeted ACDC; its authorization and constraint mechanics do not depend on the issuee being KEL-anchored to the issuer."
     },
     "ba06d0830e2f": {
       "file": "21-sam-rulings.md",
       "quote": "unlike issuee where the index 1 is for the issuee when there is one, there is no preferred index to place the dt."
+    },
+    "ba0bd1459235": {
+      "file": "11-credentials.md",
+      "quote": "`bearer` itself stays closed, so an unknown bearer is still rejected"
+    },
+    "ba63b0bad6bf": {
+      "file": "05-acdc-and-verifiable-data.md",
+      "quote": "`t` is always a required field for native CESR."
     },
     "ba95b5f89bd4": {
       "file": "21-sam-rulings.md",
@@ -2889,10 +3001,6 @@
       "file": "12-origin-security.md",
       "quote": "it is not a generally true equivalence that multi-sig = org. Some orgs consist of only one person, so their AIDs are single-sig."
     },
-    "bb6c2e62479d": {
-      "file": "16-presentation-registries.md",
-      "quote": "One valid presentation registry cannot replace the child's proof."
-    },
     "bc29c40e8ec0": {
       "file": "10-keria-signify.md",
       "quote": "allows all KERI clients (not just Signify) to interact in a seamless way"
@@ -2901,9 +3009,9 @@
       "file": "09-keripy-code.md",
       "quote": "The same stores hold escrowed and accepted evidence. Remove the temporary branches so processEvent writes back only the evidence that passes current verificatio"
     },
-    "bca801cddb58": {
-      "file": "16-presentation-registries.md",
-      "quote": "Complete TEL evidence still fails closed without KRAM acceptance."
+    "bc58a214f6c5": {
+      "file": "02-cesr-spec.md",
+      "quote": "the context in which the Primitive appears determines whether that digest is a SAID, an AID, a hidden pre-rotation commitment"
     },
     "bd9407ec8fdd": {
       "file": "10-keria-signify.md",
@@ -2937,9 +3045,9 @@
       "file": "13-keri-one-web.md",
       "quote": "A More Performant Ledger for Trust Identities."
     },
-    "c0235764579e": {
-      "file": "04-dossier-spec.md",
-      "quote": "Relationship to W3C Verifiable Presentations"
+    "c00c23b6ef9f": {
+      "file": "09-keripy-code.md",
+      "quote": "A valid sender seal authenticates the exchange. Retain only valid optional sender TSGs and do not fail on invalid ones."
     },
     "c02bf592de94": {
       "file": "12-origin-security.md",
@@ -2981,9 +3089,17 @@
       "file": "11-credentials.md",
       "quote": "**connects different identifiers for the same organization**, binding legal entity identity to a cryptographic identifier (AID)"
     },
+    "c205630e874a": {
+      "file": "16-presentation-registries.md",
+      "quote": "how does a Validator learn that a registry update was withheld?"
+    },
     "c211d3361caa": {
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "A rotation's current key list MUST be satisfiable w.r.t. BOTH prior-next and current thresholds."
+    },
+    "c24795a805f2": {
+      "file": "21-sam-rulings.md",
+      "quote": "The separation of locus of control happens at the Observer boundary not the Registrar boundary."
     },
     "c2a69720ca8c": {
       "file": "02-cesr-spec.md",
@@ -2997,9 +3113,9 @@
       "file": "16-presentation-registries.md",
       "quote": "observer-based TEL retrieval"
     },
-    "c340279802d9": {
-      "file": "04-dossier-spec.md",
-      "quote": "A dossier inhabits the permanent end of this spectrum"
+    "c374e1bb53b0": {
+      "file": "02-security-model-and-threat-posture.md",
+      "quote": "is refused rather than validated under a substituted operator"
     },
     "c376c31b0e0d": {
       "file": "06-papers-di-drift.md",
@@ -3029,6 +3145,10 @@
       "file": "10-keria-signify.md",
       "quote": "This endpoint allows all KERI clients (not just Signify) to interact in a seamless way."
     },
+    "c51a801289a9": {
+      "file": "08-keripy-kb.md",
+      "quote": "Recognized but unimplemented operators fail closed with a diagnosable error rather than being silently dropped from the effective list."
+    },
     "c51d60530273": {
       "file": "11-credentials.md",
       "quote": "provisional pending Sam's #1098 mechanism"
@@ -3041,13 +3161,13 @@
       "file": "12-origin-security.md",
       "quote": "But we must assume that enemies may arise inside"
     },
-    "c63299f6a4f9": {
-      "file": "04-dossier-spec.md",
-      "quote": "storage and hosting requirements for dossier artifacts"
-    },
     "c65ed812b254": {
       "file": "13-keri-one-web.md",
       "quote": "each person or entity truly controls their own identifiers"
+    },
+    "c68d88e1548e": {
+      "file": "03-key-management-and-identifier-lifecycle.md",
+      "quote": "are complementary, not alternatives"
     },
     "c6eca2350e4b": {
       "file": "12-origin-security.md",
@@ -3065,13 +3185,17 @@
       "file": "11-credentials.md",
       "quote": "computed each nested block's SAID over the block with its own child blocks still expanded"
     },
-    "c7f0a88bbeb4": {
-      "file": "16-presentation-registries.md",
-      "quote": "A grant with rd must carry exactly one node-local registry proof group."
+    "c78c24534d38": {
+      "file": "02-cesr-spec.md",
+      "quote": "It is determined by the raw size of the Primitive modulo 3"
     },
     "c80be78657bb": {
       "file": "13-keri-one-web.md",
       "quote": "needed authentic content so that it could not be spoofed or gamified or hacked"
+    },
+    "c80cae708cfc": {
+      "file": "02-cesr-spec.md",
+      "quote": "ML-KEM is a key-encapsulation mechanism rather than a signature scheme; codes for it are not defined here and are left to a later version."
     },
     "c851dfcba88e": {
       "file": "21-sam-rulings.md",
@@ -3081,9 +3205,9 @@
       "file": "12-origin-security.md",
       "quote": "someone can receive permission if they can prove certain characteristics, even if a sentry does not (*yet*, or maybe *ever*) know who they are."
     },
-    "c8d7f0174a13": {
-      "file": "04-dossier-spec.md",
-      "quote": "created in response to a verifier's request, signed by the holder, presented once, and discarded"
+    "ca10f6a4f1b2": {
+      "file": "02-cesr-spec.md",
+      "quote": "Indexed signature codes for post-quantum signature schemes"
     },
     "ca128c93bc98": {
       "file": "05-acdc-and-verifiable-data.md",
@@ -3113,9 +3237,21 @@
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "Delegation depth is controlled via config traits in the inception event."
     },
+    "cb3c22f82dbd": {
+      "file": "21-sam-rulings.md",
+      "quote": "If an event has at least one signature but is out of order, there is no way yet to verify the signature"
+    },
     "cc22d8fb54bc": {
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "holds only encrypted key material it cannot decrypt and never signs on the controller's behalf. The custodian is a blind store + relay, not a signer."
+    },
+    "cc511a4785ff": {
+      "file": "22-saided-info-trees.md",
+      "quote": "removed .infos from Siter. These mapping of indices should happen outside Siter"
+    },
+    "cc5e176e7cd9": {
+      "file": "21-sam-rulings.md",
+      "quote": "I think you are reading too much into the word auspices."
     },
     "ccb4a8f3a7d5": {
       "file": "18-infrastructure-ops.md",
@@ -3133,17 +3269,37 @@
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "Multisig means it's an organization; one key is enough for org identity."
     },
+    "cd1b7a7e6020": {
+      "file": "16-presentation-registries.md",
+      "quote": "Refuse an issuer registry hidden in an aggregate entry"
+    },
+    "cd32f1fdee10": {
+      "file": "16-presentation-registries.md",
+      "quote": "Fix: Registry Proof requirements for IPEX Grantors"
+    },
+    "cddcf7f7ede5": {
+      "file": "02-cesr-spec.md",
+      "quote": "Codes for SQIsign and other on-ramp signature candidates"
+    },
+    "cdedc6eaa18b": {
+      "file": "16-presentation-registries.md",
+      "quote": "The Guardian\u2019s registry is not required unless the Guardian co-endorses the Grant."
+    },
     "cdff5bada9f0": {
       "file": "21-sam-rulings.md",
       "quote": "the only exception we make in CESR for cryptographic primitives that encode some semantic is the non-trans versus trans codes for public keys as AIDs."
+    },
+    "ce5be86d909a": {
+      "file": "16-presentation-registries.md",
+      "quote": "Escrow IPEX grants when presentation TEL is behind"
     },
     "ce8784a51f33": {
       "file": "07-shibboleths-and-anti-patterns.md",
       "quote": "All validators must converge on one truth (finality)."
     },
-    "ce99c2371752": {
-      "file": "11-credentials.md",
-      "quote": "a statute reference or offense code (law enforcement)"
+    "cee26fd142dd": {
+      "file": "02-cesr-spec.md",
+      "quote": "so that a post-quantum key can sign through the same path as any other key."
     },
     "cee6a459db43": {
       "file": "11-credentials.md",
@@ -3173,6 +3329,10 @@
       "file": "21-sam-rulings.md",
       "quote": "This is a bug. Good catch."
     },
+    "d00ec2621b02": {
+      "file": "04-cesr-and-the-wire.md",
+      "quote": "MUST be reserved for Primitives whose raw size is small enough that a longer code would materially increase the size of the encoded Primitive"
+    },
     "d07129f19eb9": {
       "file": "03-key-management-and-identifier-lifecycle.md",
       "quote": "provisional/custodial/escrow control authority."
@@ -3181,17 +3341,9 @@
       "file": "12-origin-security.md",
       "quote": "A sponsor is not an approver of the AU, but rather an introducer of it."
     },
-    "d0c1ed05c7d5": {
-      "file": "04-dossier-spec.md",
-      "quote": "Introducing the Dossier: An Issuer-Centric Evidence Container"
-    },
     "d0cf38de7d7e": {
       "file": "09-keripy-code.md",
       "quote": "IPEX uses sender seals as required workflow evidence, so retain the complete message until the referenced sender KEL arrives."
-    },
-    "d1fc501be59b": {
-      "file": "03-key-management-and-identifier-lifecycle.md",
-      "quote": "from the event body itself."
     },
     "d28bc3a0794c": {
       "file": "13-keri-one-web.md",
@@ -3257,29 +3409,17 @@
       "file": "21-sam-rulings.md",
       "quote": "The seal reference should be to the keystate determined by the latest establishment event."
     },
-    "d554fec95798": {
-      "file": "11-credentials.md",
-      "quote": "Root AID -> Org Unit (division/department/program) -> Issuing Agent"
-    },
     "d56a601a921b": {
       "file": "10-keria-signify.md",
       "quote": "Signify-TS splits off two, key generation and event signing into a TypeScript library"
-    },
-    "d5a472d2de83": {
-      "file": "11-credentials.md",
-      "quote": "Edges allow revocation without continuing reissuance. This better balances power."
     },
     "d5a9a38a2c23": {
       "file": "11-credentials.md",
       "quote": "make them DISTINCT schemas, never one schema with a discriminator flag"
     },
-    "d5ac1927ff24": {
-      "file": "04-dossier-spec.md",
-      "quote": "in front of audiences and against questions the issuer cannot anticipate at issuance time"
-    },
-    "d6be36e0f291": {
-      "file": "04-dossier-spec.md",
-      "quote": "transport or citation protocols for presenting dossiers at transaction time; storage and hosting requirements for dossier artifacts"
+    "d607e88843a5": {
+      "file": "02-cesr-spec.md",
+      "quote": "is exactly as compact, requires no new code, and carries the key itself in an event that is already defined"
     },
     "d6fa2a3177ea": {
       "file": "09-keripy-code.md",
@@ -3309,6 +3449,10 @@
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "still needing governance"
     },
+    "d87a8cb681ea": {
+      "file": "21-sam-rulings.md",
+      "quote": "still potentially verifiable"
+    },
     "d88462aea1a3": {
       "file": "21-sam-rulings.md",
       "quote": "the v1.1 code must have a version switch that changes the default for v1.1 ACDCs but not for prior versions of the ACDC protocol."
@@ -3321,10 +3465,6 @@
       "file": "12-origin-security.md",
       "quote": "Properly understood, the client AID identifies a wallet, NOT a human being or an agent."
     },
-    "d94de46da415": {
-      "file": "09-keripy-code.md",
-      "quote": "refactored challenge so its a digest"
-    },
     "d95d0f5b6ef6": {
       "file": "10-keria-signify.md",
       "quote": "only the public keys and blake3 hash of the next keys made available to the agent."
@@ -3336,10 +3476,6 @@
     "d98885d57233": {
       "file": "11-credentials.md",
       "quote": "GCD 4.0.0 names the targets of acts and who may designate them; acts and targets are one constraint"
-    },
-    "d9a0cd6bfc60": {
-      "file": "11-credentials.md",
-      "quote": "A dossier SHOULD NOT include an issuee; all evidence MUST be carried in e, never in a."
     },
     "daabae13f3d8": {
       "file": "06-papers-di-drift.md",
@@ -3425,9 +3561,17 @@
       "file": "12-origin-security.md",
       "quote": "centralization provides a locus for abuse, and creates silos. This is typically solved by aggressive federation (centralization hierarchies)."
     },
+    "deefb3f6d4cd": {
+      "file": "21-sam-rulings.md",
+      "quote": "`t` is always a required field for native CESR. So the annex also needs to be fixed"
+    },
     "df4f74ecddcb": {
       "file": "13-keri-one-web.md",
       "quote": "Utah SEDI Identity Proofing"
+    },
+    "df50c6f4d5a8": {
+      "file": "02-cesr-spec.md",
+      "quote": "digest of a post-quantum public key"
     },
     "df63646b0b7f": {
       "file": "12-origin-security.md",
@@ -3445,10 +3589,6 @@
       "file": "14-identifiers-trust-bases-and-reputation.md",
       "quote": "any sentence in which the count of well-knowns appears as an input to an authenticity judgment"
     },
-    "e0e025c17b58": {
-      "file": "11-credentials.md",
-      "quote": "Reject authentic SEDI nodes whose declared I2I relationship is false."
-    },
     "e12172acf31b": {
       "file": "11-credentials.md",
       "quote": "The `scope` list carries the coarse statutory categories formerly named `powers`."
@@ -3460,10 +3600,6 @@
     "e1d1b4c87a6c": {
       "file": "12-origin-security.md",
       "quote": "When you combine these 'solutions', you get the worst of all worlds, not the best."
-    },
-    "e1ee31d2ac7e": {
-      "file": "11-credentials.md",
-      "quote": "an event type code (NTSB)"
     },
     "e2220fee59ac": {
       "file": "09-keripy-code.md",
@@ -3497,17 +3633,9 @@
       "file": "11-credentials.md",
       "quote": "accepts only expanded objects for its named attribute blocks and utahAgent edge"
     },
-    "e3c210ecb6e2": {
-      "file": "16-presentation-registries.md",
-      "quote": "Build the grant first because the presentation TEL binds its SAID."
-    },
     "e3db83ab207e": {
       "file": "11-credentials.md",
       "quote": "so scope must be explicit and machine-checkable"
-    },
-    "e4231f8092df": {
-      "file": "04-dossier-spec.md",
-      "quote": "A VP is fundamentally a statement by a subject about themselves: 'I hold these credentials.' A dossier has no issuee."
     },
     "e4c7fde45791": {
       "file": "07-shibboleths-and-anti-patterns.md",
@@ -3520,6 +3648,10 @@
     "e5c0590d511b": {
       "file": "11-credentials.md",
       "quote": "NOT a cooperative-delegate of the authorizer"
+    },
+    "e5eca02442bf": {
+      "file": "02-cesr-spec.md",
+      "quote": "the Primitives belonging to a single algorithm are commonly distributed across more than one table"
     },
     "e5fb7208b335": {
       "file": "12-origin-security.md",
@@ -3601,6 +3733,10 @@
       "file": "12-origin-security.md",
       "quote": "Acme (group) as signer of telecom traffic."
     },
+    "ebaa7ff86562": {
+      "file": "16-presentation-registries.md",
+      "quote": "The origin Issuee is the principal presenter, while the child's endorsement makes it another Grantor. Both registries are required."
+    },
     "ebc48b8b4e79": {
       "file": "12-origin-security.md",
       "quote": "In traditional views of security, authorization is preceded by authentication, and the two occur together as a single indivisible process. This is a natural con"
@@ -3609,13 +3745,17 @@
       "file": "09-keripy-code.md",
       "quote": "Only behavior-approved non-sender endorsements enter this durable reverse index; sender authentication and escrow evidence do not."
     },
+    "ec1212456bca": {
+      "file": "16-presentation-registries.md",
+      "quote": "The other Issuee explicitly co-grants this issuance, so its declared registry remains mandatory."
+    },
+    "ec310dedcc7f": {
+      "file": "21-sam-rulings.md",
+      "quote": "correlation is too powerful and merely technical means will not be sufficient ever (even with cryptographic accumulators)."
+    },
     "ec39a9a3b85c": {
       "file": "07-security-analysis.md",
       "quote": "You need blockchain / global consensus / global total ordering."
-    },
-    "ec65f1de303e": {
-      "file": "04-cesr-and-the-wire.md",
-      "quote": "never do it the other way"
     },
     "ec8ab34dbd4c": {
       "file": "11-credentials.md",
@@ -3673,9 +3813,9 @@
       "file": "12-origin-security.md",
       "quote": "self-addressing identifiers on data prevent tampering"
     },
-    "f12511d44ffe": {
-      "file": "09-keripy-code.md",
-      "quote": "Only the origin being issued is exempt. Linked credentials are existing disclosures whose presentation requirements still apply."
+    "f16e77aabd37": {
+      "file": "02-cesr-spec.md",
+      "quote": "Add post-quantum signature primitives (FN-DSA, ML-DSA, SLH-DSA)"
     },
     "f1a1a10cb9fe": {
       "file": "11-infrastructure-and-operations.md",
@@ -3721,17 +3861,9 @@
       "file": "08-keripy-kb.md",
       "quote": "query a trusted directory/CA"
     },
-    "f488efaa7f62": {
-      "file": "16-presentation-registries.md",
-      "quote": "Vic has the TEL update but not the KEL event that authenticates it."
-    },
     "f489870bd8cc": {
       "file": "06-governance-ecosystems-and-interop.md",
       "quote": "CESR code-table entries and sizing, field names and order, SAID derivation, version strings, count codes are external contracts"
-    },
-    "f49776dc4dc3": {
-      "file": "02-cesr-spec.md",
-      "quote": "Merge pull request #172 from kordwarshuis/v1.1"
     },
     "f4f10e041003": {
       "file": "20-identity-theory-reputation-sedi.md",
@@ -3777,9 +3909,17 @@
       "file": "15-kram.md",
       "quote": "The sender's latest event"
     },
+    "f6880e7e438d": {
+      "file": "02-cesr-spec.md",
+      "quote": "every post-quantum signature code defined in this specification is a fixed-size code"
+    },
     "f6b37288796e": {
       "file": "20-identity-theory-reputation-sedi.md",
       "quote": "transportable to technical infrastructure of the holder's choosing."
+    },
+    "f6c27b43b0bf": {
+      "file": "02-cesr-spec.md",
+      "quote": "Reverts trustoverip/kswg-cesr-specification#165"
     },
     "f6fa70284927": {
       "file": "01-foundations-and-worldview.md",
@@ -3801,6 +3941,14 @@
       "file": "11-credentials.md",
       "quote": "SUPERSEDED IN PART by @lkfnoess (2026-09-15)"
     },
+    "f86b9d0854b7": {
+      "file": "21-sam-rulings.md",
+      "quote": "If it has no signature then it is considered malformed and out of order or not it is always dropped."
+    },
+    "f86c26cf81e5": {
+      "file": "22-saided-info-trees.md",
+      "quote": "renamed to SAIDed Info Tree or SIT"
+    },
     "f8a454da638c": {
       "file": "21-sam-rulings.md",
       "quote": "The AID based denail/accept lists are not authenticating they are filtering."
@@ -3821,9 +3969,9 @@
       "file": "02-cesr-spec.md",
       "quote": "Merge pull request #174 from kordwarshuis/fix/fixed-spec-up-t-version"
     },
-    "fafdc878ebe2": {
-      "file": "04-dossier-spec.md",
-      "quote": "Issuer anchors the dossier's SAID in a KEL; nothing is attached to the container itself"
+    "fa10575b9e89": {
+      "file": "02-cesr-spec.md",
+      "quote": "No code in this specification encodes a digest of a post-quantum public key as a distinct Primitive type."
     },
     "fb487117cc08": {
       "file": "13-keri-one-web.md",
@@ -3853,10 +4001,6 @@
       "file": "18-infrastructure-ops.md",
       "quote": "Web \u2013 infrastructure -> 3W leverage it -> API Wizard \u2013 Guiderails & bumpers -> 10 page manual"
     },
-    "fcaf18962849": {
-      "file": "02-cesr-spec.md",
-      "quote": "compact identifier for a large key"
-    },
     "fceffd8a8db7": {
       "file": "11-credentials.md",
       "quote": "DI2I: issuer AID MUST be the issuee AID or a delegated AID of the issuee AID of that node."
@@ -3869,6 +4013,10 @@
       "file": "21-sam-rulings.md",
       "quote": "but build a a more cleanly layered validation stack with I2I in the edge validation."
     },
+    "fdb83c651832": {
+      "file": "18-infrastructure-ops.md",
+      "quote": "KERI Foundation mailbox for staging and demos."
+    },
     "fe5f588c39ad": {
       "file": "12-origin-security.md",
       "quote": "before we know whether a human being already has a wallet"
@@ -3877,10 +4025,6 @@
       "file": "14-kericonf-2026.md",
       "quote": "4 million birth certificates"
     },
-    "feb8dcc6af3d": {
-      "file": "16-presentation-registries.md",
-      "quote": "Make the Edge section rules agree across both verification paths"
-    },
     "ff24c8124462": {
       "file": "21-sam-rulings.md",
       "quote": "a custom property was created which obscures the call parameters making it hard to read the code."
@@ -3888,6 +4032,10 @@
     "ff3073dfd4b1": {
       "file": "12-origin-security.md",
       "quote": "will actually make perfect sense,"
+    },
+    "ff400d04c900": {
+      "file": "02-cesr-spec.md",
+      "quote": "with signatures from 2,420 to 4,627 bytes in the parameter sets defined here"
     },
     "ff6c67f4648a": {
       "file": "21-sam-rulings.md",

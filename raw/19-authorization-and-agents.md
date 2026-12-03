@@ -12,7 +12,7 @@ Primary sources (Sam Smith, `SmithSamuelM/Papers`, cloned at `/home/daniel/code/
 - `whitepapers/VC_Enhancement_Strategy.md`, self-versioned 1.2.8, last `4b32dd0` (2022-04-04). Two passages only.
 - `whitepapers/XORA.md`, self-versioned 0.04, last `6ca3181` (2022-02-28). Checked for relevance: one sentence touches revocation; otherwise out of scope.
 
-Daniel Hardman, The Shape of Delegated Authority, `sda.md` in `dhh1128/papers` (local `/home/daniel/code/me/papers`), repo HEAD `68a5e2f76`, file last changed `24c18bb` (2026-07-30); front matter says version 1.2, revision 2026-07-14, first dated 2026-07-11.
+Daniel Hardman, The Shape of Delegated Authority, `sda.md` in `dhh1128/papers` (local `/home/daniel/code/me/papers`). Most of this note read it at repo HEAD `68a5e2f76` (file last changed `24c18bb`, 2026-07-30, front matter version 1.2). On 2026-12-03 only §5 L85-99 was re-read at `d21414f69`, where the front matter says version 1.3, revision 2026-11-19; that re-reading replaced "liable party" with the paper's "answerable party" and "agent of record". The rest of the paper was not re-read at `d21414f69`.
 
 Specification and code checked for tier: `kswg-acdc-specification` `main` @`f0bd097de` and `v1.1` @`2362e48a1` (both the manifest pins; `upstream/v1.1` re-fetched 2026-10-14 and unmoved). keripy `main` @`80f77b73b` (the bible pin), with a negative search repeated at local HEAD `0f1966f88` (2026-10-08).
 
@@ -222,7 +222,7 @@ The bearer critique already in 07 §5.2 comes from here: "Possession of an API k
 
 ### 10.2 What it adds that EVAC lacks
 
-EVAC's resource map is a route plus a capability list. `sda.md` locates acts by effect over a kind of state (§4) and carries a separate relationship facet naming principal, relationship type, liable party, presented identity and revocation terms (§5): "Beneficiary, actor, and liable party can be three different parties" (§5). It distinguishes authority to act from authority to authorize, with a containment pattern for orchestrators that matters for agents: "Give a powerful orchestrator broad authority to authorize but an empty act surface, and its blast radius on compromise collapses" (§5). None of this appears in the EVAC deck. A chapter can present EVAC as the transport and `sda.md` as one proposal for the payload, both [proposal].
+EVAC's resource map is a route plus a capability list. `sda.md` locates acts by effect over a kind of state (§4) and carries a separate relationship facet naming principal, relationship type, agent of record, presented identity and revocation terms (§5): "Beneficiary, actor, and answerable party can be three different parties" (`sda.md` §5 L93 @`d21414f69`, version 1.3). The facet names who answers for an act, not who is liable for it, and the paper draws that line itself: "Answerable is not liable" (§5 L93 @`d21414f69`), because liability is "a conclusion the law reaches from what each party undertook and did. A credential cannot decree it" (§5 L93 @`d21414f69`). It distinguishes authority to act from authority to authorize, with a containment pattern for orchestrators that matters for agents: "Give a powerful orchestrator broad authority to authorize but an empty act surface, and its blast radius on compromise collapses" (§5). None of this appears in the EVAC deck. A chapter can present EVAC as the transport and `sda.md` as one proposal for the payload, both [proposal].
 
 ### 10.3 Open loop, and a tension with KERI's registries
 

@@ -57,10 +57,10 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: fbdd4a615, date: 2026-11-03},
+         last_scanned: {commit: fbdd4a615, date: 2026-12-03},
          last_mined:   {commit: fbdd4a615, date: 2026-09-15}}
       - {name: v1.1, role: forward, marker: "[spec-next]",
-         last_scanned: {commit: 3753f3797, date: 2026-11-03},
+         last_scanned: {commit: 3753f3797, date: 2026-12-03},
          last_mined:   {commit: 3753f3797, date: 2026-09-15}}
     feeds: [raw/01-keri-spec.md]
     chapters: ["01", "02", "03", "04", "06", "07", "09"]
@@ -72,17 +72,17 @@ sources:
 
   - id: cesr-spec
     kind: git
-    path: me/kswg-cesr-specification
+    path: wot/kswg-cesr-specification
     remote: upstream
     watch: [spec/spec-body.md, spec/terms-and-definitions-intro.md, spec/terms-definitions]
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: bad6edd84, date: 2026-11-03},
+         last_scanned: {commit: bad6edd84, date: 2026-12-03},
          last_mined:   {commit: bad6edd84, date: 2026-09-15}}
       - {name: v1.1, role: forward, marker: "[spec-next]",
-         last_scanned: {commit: 65fd7518b, date: 2026-11-03},
-         last_mined:   {commit: 65fd7518b, date: 2026-09-15}}
+         last_scanned: {commit: e6ccca18a, date: 2026-12-03},
+         last_mined:   {commit: e6ccca18a, date: 2026-12-03}}
     feeds: [raw/02-cesr-spec.md]
     chapters: ["04", "07"]
     caveat: >-
@@ -93,16 +93,16 @@ sources:
 
   - id: acdc-spec
     kind: git
-    path: me/kswg-acdc-specification
+    path: wot/kswg-acdc-specification
     remote: upstream
     watch: [spec/spec-body.md, spec/terms-and-definitions-intro.md, spec/terms-definitions]
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: f0bd097de, date: 2026-11-03},
+         last_scanned: {commit: f0bd097de, date: 2026-12-03},
          last_mined:   {commit: f0bd097de, date: 2026-09-15}}
       - {name: v1.1, role: forward, marker: "[spec-next]",
-         last_scanned: {commit: 2362e48a1, date: 2026-11-03},
+         last_scanned: {commit: 2362e48a1, date: 2026-12-03},
          last_mined:   {commit: 2362e48a1, date: 2026-09-15}}
     feeds: [raw/03-acdc-spec.md]
     chapters: ["05", "07", "08", "10"]
@@ -113,13 +113,13 @@ sources:
 
   - id: dossier-spec
     kind: git
-    path: me/kswg-dossier-specification
+    path: wot/kswg-dossier-specification
     remote: upstream
     watch: [spec/dossier-spec-body.md, spec/dossier-spec-head.md, spec/terms-definitions, schemas, .ref]
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: 6fcf84127, date: 2026-11-03},
+         last_scanned: {commit: 6fcf84127, date: 2026-12-03},
          last_mined:   {commit: 6fcf84127, date: 2026-11-03}}
     feeds: [raw/04-dossier-spec.md]
     chapters: ["05", "06", "08"]
@@ -148,22 +148,23 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 94f5423a3, date: 2026-11-03},
-         last_mined:   {commit: 94f5423a3, date: 2026-11-03}}
+         last_scanned: {commit: 740cef879, date: 2026-12-03},
+         last_mined:   {commit: 740cef879, date: 2026-12-03}}
     feeds: [raw/09-keripy-code.md, raw/15-kram.md, raw/16-presentation-registries.md,
             raw/17-spac-tsp-privacy.md, raw/18-infrastructure-ops.md,
-            raw/19-authorization-and-agents.md, raw/21-sam-rulings.md]
+            raw/19-authorization-and-agents.md, raw/21-sam-rulings.md,
+            raw/22-saided-info-trees.md]
     chapters: ["03", "04", "05", "08", "09", "10", "11", "12", "13"]
     caveat: >-
-      Mined 2026-11-03 at 94f5423a3, PARTIALLY, and each note's header says which parts: raw/09 read
-      acdc/chaining.py, vdr/verifying.py and acdc/scheming.py in full, acdc/ipexing.py in full except the
-      `apply` builder and the admit/spurn/loadHandlers bodies, the changed regions of vdr/eventing.py and
-      peer/exchanging.py, and only diffs of kering.py, core/eventing.py, counting.py, regeventing.py,
-      registering.py, basing.py and habbing.py; coring.py, indexing.py, helping.py and serdering.py were
-      NOT re-read, and raw/09's sections resting on them keep 80f77b73b or 3a8e01ae stamps. raw/21 read
-      core/eventing.py's out-of-order escrow path and parsing.py's msgProcess drop. raw/15 (KRAM) was not
-      re-read this pass: kraming.py did not change. raw/16's 2026-11 reading is recorded in its header.
-      Version line still 2.1.0-dev1. KERIA consumes keripy 1.2.x
+      Mined 2026-12-03 at 740cef879, PARTIALLY, and each note's header says which parts. raw/09 read
+      acdc/evaluating.py in full, most of acdc/ipexing.py, the changed regions of vdr/verifying.py,
+      core/eventing.py (#1763, #1770), acdc/scheming.py and the small counting/exchanging/basing diffs;
+      coring.py, indexing.py, helping.py, recording.py, forwarding.py and kraming.py were NOT re-read by
+      raw/09, and its sections resting on unchanged files keep older stamps. raw/15 read kraming.py's two
+      changed hunks and Kevery.processMsg. raw/21 read named regions of evaluating.py, ipexing.py,
+      eventing.py and parsing.py. raw/16, raw/18 and raw/22 (new, sit/ and TypedStructs) record their own
+      readings in their headers. The earlier pin 94f5423a3 (2026-11-03) covers what this pass did not
+      re-read. Version line still 2.1.0-dev1. KERIA consumes keripy 1.2.x
       (keri==1.2.14), not this line — see raw/10 §11a. raw/17 (spac/, app/forwarding.py, app/keeping.py,
       peer/exchanging.py, core/counting.py) and raw/18 (app/agenting.py, app/indirecting.py) cite the files
       they read at 927c0cb87, which is ahead of last_mined; those readings cover only the files named.
@@ -176,7 +177,7 @@ sources:
     check: monthly
     branches:
       - {name: knowledge, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 9489ac9bd, date: 2026-11-03},
+         last_scanned: {commit: 9489ac9bd, date: 2026-12-03},
          last_mined:   {commit: 9489ac9bd, date: 2026-09-15}}
     feeds: [raw/08-keripy-kb.md]
     chapters: ["03", "04", "07"]
@@ -195,7 +196,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 928ce26a4, date: 2026-11-03},
+         last_scanned: {commit: 928ce26a4, date: 2026-12-03},
          last_mined:   {commit: 928ce26a4, date: 2026-10-03}}
     feeds: [raw/10-keria-signify.md]
     chapters: ["03", "06", "12"]
@@ -211,7 +212,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: d10cabd, date: 2026-11-03},
+         last_scanned: {commit: d10cabd88, date: 2026-12-03},
          last_mined:   {commit: d10cabd, date: 2026-11-03}}
     feeds: [raw/17-spac-tsp-privacy.md]
     chapters: ["12"]
@@ -257,7 +258,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 6e07dc926, date: 2026-11-03},
+         last_scanned: {commit: 22581dd19, date: 2026-12-03},
          last_mined:   {commit: 6e07dc926, date: 2026-11-03}}
     feeds: [raw/10-keria-signify.md]
     chapters: ["03", "06", "12"]
@@ -282,7 +283,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: 68a5e2f76, date: 2026-11-03},
+         last_scanned: {commit: d21414f69, date: 2026-12-03},
          last_mined:   {commit: 68a5e2f76, date: 2026-10-03}}
     feeds: [raw/05-papers-priority.md, raw/06-papers-di-drift.md, raw/19-authorization-and-agents.md]
     chapters: ["01", "02", "03", "04", "05", "06", "07"]
@@ -299,7 +300,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: 149fa6c35, date: 2026-11-03},
+         last_scanned: {commit: 149fa6c35, date: 2026-12-03},
          last_mined:   {commit: 149fa6c35, date: 2026-07-17}}
     feeds: [raw/07-security-analysis.md]
     chapters: ["01", "02", "07"]
@@ -365,7 +366,7 @@ sources:
     check: monthly
     branches:
       - {name: master, role: standardizing, marker: "[proposal]",
-         last_scanned: {commit: b47f21597, date: 2026-11-03},
+         last_scanned: {commit: d96cd9fb8, date: 2026-12-03},
          last_mined:   {commit: b47f21597, date: 2026-10-14}}
     feeds: [raw/15-kram.md, raw/17-spac-tsp-privacy.md, raw/18-infrastructure-ops.md,
             raw/19-authorization-and-agents.md, raw/20-identity-theory-reputation-sedi.md]
@@ -397,7 +398,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[spec]",
-         last_scanned: {commit: ccda6b331, date: 2026-11-03},
+         last_scanned: {commit: ccda6b331, date: 2026-12-03},
          last_mined:   {commit: ccda6b331, date: 2026-11-03}}
     feeds: [raw/17-spac-tsp-privacy.md]
     chapters: ["04", "06", "07", "12"]
@@ -419,7 +420,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[proposal]",
-         last_scanned: {commit: 2d84ef2b0, date: 2026-11-03},
+         last_scanned: {commit: 2d84ef2b0, date: 2026-12-03},
          last_mined:   {commit: 2d84ef2b0, date: 2026-10-14}}
     feeds: [raw/20-identity-theory-reputation-sedi.md]
     chapters: ["01", "06", "14"]
@@ -440,7 +441,7 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 48bb46a24, date: 2026-11-03},
+         last_scanned: {commit: 126aafa16, date: 2026-12-03},
          last_mined:   {commit: 48bb46a24, date: 2026-11-03}}
     feeds: [raw/18-infrastructure-ops.md]
     chapters: ["11"]
@@ -456,8 +457,8 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[code]",
-         last_scanned: {commit: 9be717f8a, date: 2026-11-03},
-         last_mined:   {commit: 9be717f8a, date: 2026-10-14}}
+         last_scanned: {commit: c2becc352, date: 2026-12-03},
+         last_mined:   {commit: c2becc352, date: 2026-12-03}}
     feeds: [raw/18-infrastructure-ops.md]
     chapters: ["11"]
     caveat: >-
@@ -472,8 +473,8 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[practice]",
-         last_scanned: {commit: ab0e3c296, date: 2026-11-03},
-         last_mined:   {commit: 14c8f616e, date: 2026-10-14}}
+         last_scanned: {commit: fd0d1ee78, date: 2026-12-03},
+         last_mined:   {commit: fd0d1ee78, date: 2026-12-03}}
     feeds: [raw/18-infrastructure-ops.md]
     chapters: ["11"]
     caveat: >-
@@ -487,8 +488,8 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[practice]",
-         last_scanned: {commit: f7d7a8fd2, date: 2026-11-03},
-         last_mined:   {commit: f7d7a8fd2, date: 2026-11-03}}
+         last_scanned: {commit: 6f5a9bc2a, date: 2026-12-03},
+         last_mined:   {commit: 6f5a9bc2a, date: 2026-12-03}}
     feeds: [raw/18-infrastructure-ops.md, raw/14-kericonf-2026.md]
     chapters: ["10", "11"]
     caveat: >-
@@ -504,8 +505,8 @@ sources:
     check: monthly
     branches:
       - {name: main, role: standardizing, marker: "[practice]",
-         last_scanned: {commit: 32dcbd712, date: 2026-11-03},
-         last_mined:   {commit: 32dcbd712, date: 2026-11-03}}
+         last_scanned: {commit: 6f7385f3f, date: 2026-12-03},
+         last_mined:   {commit: 6f7385f3f, date: 2026-12-03}}
     feeds: [raw/18-infrastructure-ops.md, raw/14-kericonf-2026.md]
     chapters: ["10", "11"]
     caveat: >-
@@ -550,7 +551,7 @@ sources:
     kind: gh-discussions
     repo: WebOfTrust/keripy
     check: monthly
-    since: 2026-11-03
+    since: 2026-12-03
     primary_authors: [SmithSamuelM]
     feeds: [raw/15-kram.md, raw/16-presentation-registries.md, raw/08-keripy-kb.md, raw/21-sam-rulings.md]
     chapters: ["03", "05", "06", "07", "08", "09", "10", "12", "13", "14"]
@@ -567,7 +568,7 @@ sources:
     kind: gh-prs
     repo: WebOfTrust/keripy
     check: monthly
-    since: 2026-11-03
+    since: 2026-12-03
     feeds: []
     chapters: ["03", "04", "05", "08", "09", "10"]
     caveat: >-
@@ -578,7 +579,7 @@ sources:
     kind: gh-issues
     repo: WebOfTrust/keripy
     check: monthly
-    since: 2026-11-03
+    since: 2026-12-03
     primary_authors: [SmithSamuelM]
     feeds: [raw/21-sam-rulings.md]
     chapters: ["03", "04", "05", "08", "09"]
@@ -595,7 +596,7 @@ sources:
       - trustoverip/kswg-acdc-specification
       - trustoverip/kswg-cesr-specification
     check: monthly
-    since: 2026-11-03
+    since: 2026-12-03
     primary_authors: [SmithSamuelM]
     feeds: [raw/21-sam-rulings.md]
     chapters: ["03", "04", "05", "08"]

@@ -29,7 +29,7 @@ The 2026-11-03 pass read only the three signify-ts source files that changed bet
 
 `6e07dc926` is an ancestor of `upstream/main` (`git merge-base --is-ancestor 6e07dc926 upstream/main` succeeds; `git branch -a --contains 6e07dc926` lists `remotes/upstream/main`). The work arrived as twelve commits touching `src`, authored by Daniel Hardman and committed to `main` by Kent Bull (git committer field): `7f7c541` through `44d2801` for the parser and `52534a9` for the codes. No tag in this checkout contains `52534a9`, and `package.json` reads `"version": "0.4.1",` at `6e07dc926`, so the work is on `main` and not shown here to be in a tagged release.
 
-What is `[code]` at `6e07dc926`, and what is not, is set out in §12. In one line: signify-ts sizes, frames and parses all 33 CESR 1.1 post-quantum primitives, and it cannot sign or verify with any of them. Nothing else in the library calls the parser; it is exported for consumers.
+What is `[code]` at `6e07dc926`, and what is not, is set out in §12. In one line: signify-ts sizes, frames and parses all 33 post-quantum primitives of CESR `v1.1` as it stood at `65fd7518b`, a table since reverted from that branch (§12a), and it cannot sign or verify with any of them. Nothing else in the library calls the parser; it is exported for consumers.
 
 Readers will meet the older position elsewhere. `bible/04` and the signify-ts manifest caveat at `refresh/sources.yaml` describe this work as existing only on `feat/cesr-pq-codes` and `feat/cesr-stream-parser*` in `dhh1128/signify-ts`. The fork commit those sources cite, `4ed767b`, is not what landed: no branch in this checkout contains it, upstream carries different commits, and the parser has changed since (for example, the sequence-number lifting the fork version did is gone, §12e). Cite `6e07dc926`, never the fork.
 
@@ -395,11 +395,11 @@ Two existing rows changed meaning. At `5a174b545` the tables held `'2AAA': new S
 Sizing is all signify-ts can do with these codes. It cannot sign or verify with any of them: `Verfer` admits a fixed set, `const VERFER_CODES = new Set([` (`src/keri/core/verfer.ts`, L6 @`6e07dc926`), holding only Ed25519 and ECDSA secp256r1 codes, and `Signer` throws `` `Unsupported signer code = ${code}.` `` for anything but `Ed25519_Seed` (`src/keri/core/signer.ts`, `Signer` constructor, L53). So the accurate statement is that signify-ts sizes, frames and parses post-quantum primitives and has no post-quantum cryptography.
 
 Cross-implementation state at the pins now in the corpus:
-- CESR `v1.1` at `65fd7518b` defines the 33 codes `[spec-next]`; CESR `main` at `bad6edd84` defines none (cross-reference to `raw/02`, not re-read here). Pull request trustoverip/kswg-cesr-specification#178, which reverts the table from `v1.1`, is open and unmerged, last updated 2026-09-22 (GitHub API, read 2026-11-03).
+- No CESR branch defines the codes at its current head. `v1.1` defined all 33 at `65fd7518b`; kswg-cesr-specification #178 reverted them, merged 2026-11-10 as `e6ccca18a`, and `main` at `bad6edd84` has none of them (cross-reference to `raw/02`). Open PRs #185 and #186 re-propose post-quantum codes with a different assignment: #185 puts the ML-DSA-65 signature at `1AAQ` (spec/spec-body.md L1021 @`0e5530222`), where signify-ts has the FN-DSA-512 verification key. They are `[proposal]`.
 - keripy `main` at `94f5423a3` has no post-quantum codes (cross-reference to `raw/09`, section 10, item 3, not re-read here).
-- signify-ts `main` at `6e07dc926` has all 33, as sizes.
+- signify-ts `main` still has all 33, as sizes, at `22581dd19` (2026-12-02): "'1AAQ': new Sizage(4, 0, 1200, 0), // FN-DSA-512 public verification key" (`matter.ts` L173 @`22581dd19`). The one commit since `6e07dc926` touched `core.ts` and `serder.ts`, not the tables.
 
-So the TypeScript client is now ahead of the reference implementation and of the standardizing line, and level with a forward branch that has an open revert against it. Every row is still `[spec-next]` as a statement about CESR; the `[code]` claim is only that signify-ts frames them.
+So the TypeScript client frames a code table that no specification branch now carries, and that the open re-proposal assigns differently. The rows have no specification marker at all; the `[code]` claim is only that signify-ts frames them as the reverted `v1.1` table did.
 
 ### 12b. The stream parser: sizing is a lookup on the code `[code]`
 
