@@ -40,6 +40,10 @@ Em dash with a space each side ( — ), never `--`. US spelling. Dates are ISO, 
 
 The section sign (`§`) is not used in anything the corpus writes, because it cannot be typed on most keyboards. Locators and cross-references use the forms below instead. It survives only inside a quotation whose source uses it.
 
+### Version numbers {#version-numbers}
+
+Four version numbers travel with KERI, and the corpus keeps them apart. A bare "v1" or "v2", or "version 1" and "version 2", always means the protocol version, the one a message's version string carries (1.XX or 2.XX). The genus version is named as such. A specification is named by its branch or tag (`main`, the `v1.1` branch, the `v1.0` tag), never by the "Specification Status" label in its head, which on `main` reads "v1.1" and so collides with the branch of that name. A package version is written as the package states it, `keri==1.2.14` or `2.1.0-dev1`, and never shortened to v1 or v2. Chapter 04's section on which version new work targets defines all four with citations. Not checked.
+
 ## Provenance markers {#markers}
 
 A marker says what kind of evidence a claim rests on. Each kind answers a different question, so the markers are not a ranking, and only `[spec]` says what conformance requires. A claim carries the marker of the evidence it actually has and never borrows a stronger kind, even when a specification editor makes it in a discussion; changing a marker needs new evidence at a named commit. Older text sometimes calls a marker's kind its tier. A marker is written plain, with no bold and no code span. This section is the legend that `build-bible.py` and the site generate from.

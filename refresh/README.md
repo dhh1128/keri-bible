@@ -12,7 +12,7 @@ The finding that shaped the design, measured 2026-09-15: the ACDC specification'
 
 ## The two spec lines are not interchangeable
 
-`main`/v1.0 is what the community is actively standardizing: that is what "normative" means today. `v1.1` is new thinking, likely but not certain to fold into the next standard. A claim resting on v1.1 is stronger than a GitHub discussion and weaker than the standardizing text, so it gets its own marker:
+The `main` branch is what the community is actively standardizing: that is what "normative" means today. `v1.1` is new thinking, likely but not certain to fold into the next standard. A claim resting on v1.1 is stronger than a GitHub discussion and weaker than the standardizing text, so it gets its own marker: Branch names are not document versions: since 2026-03-04 each specification's `main` labels itself "v1.1 Draft" (the frozen edition is "v1.0"), so the `v1.1` git branch and the `main` branch's "v1.1" label are different things, and a bare "v1.1" in this corpus always means the branch. Both lines specify KERI and ACDC protocol version 2.00; see `docs/house-style.md` on version numbers.
 
     [code]  implementation behaves this way at a named commit
     [proposal]  proposed in a discussion or whitepaper
