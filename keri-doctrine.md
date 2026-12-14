@@ -123,6 +123,8 @@ Each row is a framing whose shape encodes a prior KERI rejects. Hear the reflex 
 | Canonicalize the JSON. | Commit to exact bytes with a SAID. | [07, 6.4](bible/07-shibboleths-and-anti-patterns.md#json-canonicalization) |
 | A secure system prevents forks. | A survivable one makes them evident and recoverable. | [07, 7.1](bible/07-shibboleths-and-anti-patterns.md#preventing-forks) |
 | A witness threshold gives global safety. | It makes conflicting versions hard to receipt and easy to expose, which is not global safety. | [07, 7.4](bible/07-shibboleths-and-anti-patterns.md#witness-threshold) |
+| One bad signature voids the group's whole set. | Credit each verified signature against the threshold; a veto lets one hacked member block its own removal. | [07, 7.6](bible/07-shibboleths-and-anti-patterns.md#signature-set-veto) |
+| Under a flood, drop escrowed events to protect the node. | Expire held events by age, as keripy does; evicting them under load can discard the rotation that recovers the identifier. | [07, 7.7](bible/07-shibboleths-and-anti-patterns.md#escrow-eviction) |
 | A witness is a notary or validator. | A witness stores and serves; it asserts nothing. | [07, 8.1](bible/07-shibboleths-and-anti-patterns.md#witness-not-ca) |
 | A watcher can distrust an identifier. | A watcher reports; the relying party decides. | [07, 8.2](bible/07-shibboleths-and-anti-patterns.md#watcher-enforcement) |
 | The delegator vouches for every delegatee. | Each delegation is checked, not inherited. | [07, 8.4](bible/07-shibboleths-and-anti-patterns.md#did-trait) |

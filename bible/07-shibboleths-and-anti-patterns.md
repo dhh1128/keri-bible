@@ -174,6 +174,14 @@ In "KERI is therefore not duplicity-resistant but only duplicity-evident", the w
 
 The premise is "a proof-technique simplification, NOT a KERI deployment requirement... Removing it does not break KERI's security — it shifts the focus from prevention to detection and recovery" (dg-c06-claude.md, sections 3 and 5). Separate the proofs' scope from the protocol's model, in which a malicious controller triggers detection.
 
+### 7.6 "One invalid signature taints the set, so refuse the group's evidence." {#signature-set-veto}
+
+[spec] Thresholds count "verified signatures on that event" (KERI spec > Fractionally Weighted Threshold, L1419), so each signature is credited alone. Voiding the set hands every member a veto, including over the rotation that removes a stolen key ([chapter 03, section 7](03-key-management-and-identifier-lifecycle.md#signature-crediting)).
+
+### 7.7 "Under a flood, discard escrowed events to protect the node." {#escrow-eviction}
+
+[code] keripy expires escrow by age (keripy core/eventing.py, Kevery, L4226 @`740cef879`). Eviction under load lets whoever floods the escrow flush out a waiting recovery rotation ([chapter 03, section 1](03-key-management-and-identifier-lifecycle.md#escrow-bounds)).
+
 ## 8. Role-confusion tells: witness, watcher, backer, agent {#role-confusion-tells}
 
 ### 8.1 "A witness is a CA / a blockchain validator / a notary." {#witness-not-ca}
@@ -332,6 +340,8 @@ Whose authority? Verified or merely parsed? Which invariant does this guard prot
 - Adopt only the parts you need. → The adversary targets the omission [proposal] ([6.6](#keri-light)).
 - Security means preventing forks. → Make them evident and recoverable ([7.1](#preventing-forks)).
 - Witness agreement is global safety. → It is accountability ([7.4](#witness-threshold)).
+- One bad signature voids the set. → Credit each one alone ([7.6](#signature-set-veto)).
+- Drop escrow under a flood. → Expire it by age ([7.7](#escrow-eviction)).
 - A witness or watcher has authority. → It stores or reports; the relying party decides ([8.1](#witness-not-ca)).
 - `DID` vouches transitively. → Unspecified; [spec-next] one delegation only ([8.4](#did-trait)).
 - Observers are a cache. → They are security roles ([8.5](#observer-not-cache)).
